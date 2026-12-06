@@ -1,0 +1,7 @@
+split,arm,seed,n_train,n_countries,wide_shelf,wide_share,shelf_km_med,usa,jpn,abslat_ge45_share,south_share,tidal_range_med,shared_with_its_pair,sha1
+exp_split_rev1_r298narrow_s1.csv,narrow shelves only,1,298,42,0,0.0,18.9,61,75,0.235,0.201,1.71,156,c382f01010a4
+exp_split_rev1_r298matched_s1.csv,"same countries and counts, any shelf",1,298,42,89,0.299,29.8,61,75,0.218,0.185,1.69,156,4af4341d05df
+exp_split_rev1_r298narrow_s2.csv,narrow shelves only,2,298,43,0,0.0,19.6,61,75,0.242,0.205,1.69,150,8495abd6df8e
+exp_split_rev1_r298matched_s2.csv,"same countries and counts, any shelf",2,298,43,91,0.305,35.0,61,75,0.215,0.191,1.55,150,db51dc97195e
+exp_split_rev1_r298narrow_s3.csv,narrow shelves only,3,298,43,0,0.0,18.3,61,76,0.255,0.195,1.72,152,948891cfee64
+exp_split_rev1_r298matched_s3.csv,"same countries and counts, any shelf",3,298,43,95,0.319,34.2,61,76,0.232,0.185,1.72,152,8415b22deb29

@@ -71,3 +71,25 @@ Notes.
   legacy factor rows were retired with the September 2026 revision.
 - The coverage indicator that appeared in a September 2026 draft was withdrawn from the manuscript on 2026-09-10 and its
   artifacts were removed from this repository on 2026-09-14.
+
+## First revision (v1.1.0)
+
+The supplementary tables added in the revision are generated: `scripts/experiments/rev1/make_si_tables.py` reads the result
+tables below, prints each number with a fixed rounding rule, and records for every printed number the file, row and column it
+comes from in `outputs/rev1/si_tables/ledger_si_tables.csv`. The values are therefore not repeated here.
+
+| Element of the revised manuscript | Artifact | Producing script |
+|---|---|---|
+| Supplementary Table 2, reference forecasts and absolute errors | `outputs/rev1/baselines_by_lead.csv`, `outputs/rev1/baselines_summary.csv`, `outputs/rev1/baselines_context_summary.csv` | `scripts/experiments/rev1/baselines_eval.py`, `baselines_context.py` |
+| Methods, the two regressions in storm windows | `outputs/rev1/context_regression_storms.csv`, `outputs/rev1/local_regression_storms.csv` | `scripts/experiments/rev1/context_regression_storms.py`, `local_regression_storms.py` |
+| Supplementary Table 3, checks of the main evaluation; Table 1, last row | `outputs/rev1/checks_760.csv`, `outputs/rev1/summary.tsv`, `outputs/rev1/mask_retrain_summary.csv`, `outputs/eval_full_lstmq_rev1_*_cont.csv` | `scripts/experiments/rev1/rev1_checks_figure.py`, `rev1_summary.py`, `mask_retrain_summary.py`, `scripts/eval_full.py` |
+| Supplementary Table 5, last column (forecast forcing rescaled to the reanalysis) | `outputs/rev1/baselines_gefs.csv`, `outputs/rev1/baselines_gefs_by_lead.csv`, `outputs/rev1/baselines_gefs_peak_capture.csv`, `outputs/rev1/baselines_gefs_forcing_map.csv` | `scripts/experiments/rev1/baselines_gefs.py` |
+| Supplementary Table 7, operational surge forecasts | `outputs/rev1/estofs_summary_2021_2022.csv`, `outputs/rev1/europe_summary.csv` (per gauge and by lead beside them) | `scripts/experiments/rev1/estofs_compare.py`, `europe_compare.py` |
+| Supplementary Table 10a, number of countries | `outputs/rev1/composition_c1_c10.csv`, `outputs/rev1/composition_c1_c10_runs.csv` | `scripts/experiments/rev1/composition_summary.py`, `composition_figure.py` |
+| Supplementary Table 10b, shelf width | `outputs/rev1/regime_intervention_summary.csv`, `outputs/rev1/regime_intervention_runs.csv`, `outputs/rev1/regime_checks_training_sets.csv` | `scripts/experiments/rev1/regime_intervention.py`, `regime_intervention_checks.py`, `make_regime_splits.py` |
+| Supplementary Table 12, warning scores | `outputs/rev1/warning_detection.csv`, `outputs/rev1/warning_pinball_by_lead.csv`, `outputs/rev1/warning_peak_timing.csv`, `outputs/rev1/warning_reliability3.csv` | `scripts/experiments/rev1/warning_metrics.py` |
+| Supplementary Table 13, separation between training and test data | `outputs/rev1/storm_separation.csv`, `outputs/rev1/storm_separation_yearblock.csv`, `outputs/rev1/regime_checks_submitted_model_distance.csv` | `scripts/experiments/rev1/storm_separation.py`, `storm_separation_yearblock.py`, `regime_intervention_checks.py` |
+| Supplementary Table 15, checks of the weather input | `outputs/rev1/forcing_checks.csv`, `outputs/rev1/forcing_2017_change.csv`, `outputs/rev1/seacell_forcing_ratio.csv`, `outputs/rev1/precip_checks.csv`, `outputs/rev1/tc_stratification.csv`, `outputs/rev1/gefs_ops_checks.csv`, `outputs/rev1/gefs_ensemble_skill.csv` | `scripts/experiments/rev1/forcing_checks.py`, `precip_checks.py`, `tc_stratification.py`, `gefs_ensemble.py`, `gefs_ensemble_stats.py` |
+| Methods, skew surge | `outputs/rev1/skew_surge.csv` | `scripts/experiments/rev1/skew_surge.py` |
+| Methods, seismic mask against the tsunami database | `outputs/rev1/seismic_mask_check.csv`, `catalog/rev1_seismic_confirmed_pairs.csv` | `scripts/experiments/rev1/seismic_mask_check.py` |
+| Columns added to Supplementary Table 8 (coverage in the withheld regions) and Supplementary Table 12b (all leads) | `outputs/eval_full_lstmq_v2rot{jp,eu,na,ocr2}_cont.log`, `outputs/eval_pinball_cont.log`, `outputs/rev1/warning_pinball_by_lead.csv` | `scripts/eval_full.py`, `scripts/experiments/eval_pinball.py`, `scripts/experiments/rev1/warning_metrics.py` |

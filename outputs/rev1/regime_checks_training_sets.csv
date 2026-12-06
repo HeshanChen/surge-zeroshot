@@ -1,0 +1,14 @@
+training_set,split,gauges,countries,wide_shelf,wide_share_pct,no_sea_within_100km,shelf_missing
+full model (S0),exp_split_final.csv,760,52,347,45.7,30,0
+C1,exp_split_rev1_c298strat_s1.csv,298,51,131,44.0,14,0
+C2,exp_split_rev1_c298strat_s2.csv,298,51,143,48.0,10,0
+C3,exp_split_rev1_c298strat_s3.csv,298,50,137,46.0,6,0
+C4,exp_split_rev1_c298strat_s4.csv,298,49,122,40.9,8,0
+C5,exp_split_rev1_c298strat_s5.csv,298,50,134,45.0,11,0
+C6-C10 (USA and Japan),exp_split_c298usjp.csv,298,2,109,36.6,15,0
+RN1,exp_split_rev1_r298narrow_s1.csv,298,42,0,0.0,0,0
+RN2,exp_split_rev1_r298narrow_s2.csv,298,43,0,0.0,0,0
+RN3,exp_split_rev1_r298narrow_s3.csv,298,43,0,0.0,0,0
+RK1,exp_split_rev1_r298matched_s1.csv,298,42,89,29.9,8,0
+RK2,exp_split_rev1_r298matched_s2.csv,298,43,91,30.5,12,0
+RK3,exp_split_rev1_r298matched_s3.csv,298,43,95,31.9,12,0

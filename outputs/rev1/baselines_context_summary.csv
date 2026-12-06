@@ -1,0 +1,17 @@
+row,reference,key,rmse_reference_cm,rmse_model_cm,reference_skill_vs_persistence,model_skill_vs_reference,ci_lo,ci_hi,gauges_model_lower,gauges
+4 h,persistence,persistence,5.261,3.868,0.0,26.47,22.28,30.55,82,84
+4 h,"regression on the 208-h context, chosen on validation gauges (9 terms, lam 3, global damping)",selected,4.884,3.868,7.16,20.8,18.13,23.95,83,84
+8 h,persistence,persistence,6.435,4.485,0.0,30.3,26.24,34.42,81,84
+8 h,"regression on the 208-h context, chosen on validation gauges (9 terms, lam 3, global damping)",selected,5.496,4.485,14.6,18.38,15.2,21.77,82,84
+12 h,persistence,persistence,6.429,4.689,0.0,27.06,22.31,31.89,78,84
+12 h,"regression on the 208-h context, chosen on validation gauges (9 terms, lam 3, global damping)",selected,5.196,4.689,19.18,9.76,5.19,14.03,71,84
+24 h,persistence,persistence,7.972,5.23,0.0,34.4,28.1,39.47,77,84
+24 h,"regression on the 208-h context, chosen on validation gauges (9 terms, lam 3, global damping)",selected,5.709,5.23,28.39,8.4,2.17,12.97,60,84
+48 h,persistence,persistence,10.291,6.222,0.0,39.54,34.48,43.52,79,84
+48 h,"regression on the 208-h context, chosen on validation gauges (9 terms, lam 3, global damping)",selected,6.896,6.222,32.99,9.77,3.71,14.35,62,84
+all leads,persistence,persistence,8.543,5.358,0.0,37.28,33.49,40.83,81,84
+all leads,"regression on the 208-h context, chosen on validation gauges (9 terms, lam 3, global damping)",selected,6.185,5.358,27.6,13.37,9.79,16.23,77,84
+"storm windows, 8 h",persistence,persistence,16.608,10.668,0.0,35.77,26.7,43.93,72,79
+"storm windows, 8 h","regression on the 208-h context, chosen on validation gauges (9 terms, lam 3, global damping)",selected,12.833,10.668,22.73,16.87,10.17,22.99,62,79
+"storm windows, 24 h",persistence,persistence,21.002,11.517,0.0,45.16,34.53,53.07,71,79
+"storm windows, 24 h","regression on the 208-h context, chosen on validation gauges (9 terms, lam 3, global damping)",selected,13.74,11.517,34.58,16.18,5.4,23.78,54,79

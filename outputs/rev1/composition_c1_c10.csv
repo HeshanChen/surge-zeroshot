@@ -1,0 +1,9 @@
+gauges,lead,diverse_min,diverse_mean,diverse_max,two_min,two_mean,two_max,gap_worst_div_minus_best_two,two_runs_positive,submitted diverse,submitted two-country
+all 84 test gauges,8 h,23.23,24.82,26.27,-8.12,-3.66,0.26,22.98,1,23.85,-1.71
+all 84 test gauges,24 h,25.53,28.24,30.02,-6.91,-1.32,5.88,19.65,2,,
+all 84 test gauges,48 h,31.73,33.58,35.11,1.1,9.08,15.43,16.3,5,,
+all 84 test gauges,all leads,29.33,31.22,32.84,0.02,5.02,9.36,19.98,5,28.68,7.49
+European test gauges (18),8 h,21.4,22.66,24.58,-31.64,-14.3,-4.92,26.32,0,23.81,-13.9
+European test gauges (18),24 h,30.05,33.02,35.19,-19.59,-8.56,1.47,28.57,2,,
+European test gauges (18),48 h,36.04,38.0,40.5,-8.63,-0.22,9.64,26.4,2,,
+European test gauges (18),all leads,31.37,33.64,36.04,-15.29,-4.89,4.12,27.24,2,35.3,-7.98

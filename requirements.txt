@@ -10,3 +10,4 @@ cfgrib
 matplotlib
 cartopy
 scipy
+eccodes

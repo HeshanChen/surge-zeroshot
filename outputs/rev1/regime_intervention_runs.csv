@@ -1,0 +1,97 @@
+arm,run,group,gauges,8 h,24 h,all leads
+narrow shelves only (RN),RN1,wide shelf (100 km or more),21,15.82,13.19,17.25
+narrow shelves only (RN),RN1,other test gauges,63,27.88,31.03,34.28
+narrow shelves only (RN),RN1,"wide shelf, country in the training sets",20,16.32,13.84,17.92
+narrow shelves only (RN),RN1,shelf below 50 km,51,27.73,31.44,34.53
+narrow shelves only (RN),RN1,shelf 50 to 100 km,12,28.28,29.83,33.62
+narrow shelves only (RN),RN1,all 84,84,23.36,24.26,28.02
+narrow shelves only (RN),RN2,wide shelf (100 km or more),21,16.86,14.71,18.33
+narrow shelves only (RN),RN2,other test gauges,63,28.86,32.12,34.71
+narrow shelves only (RN),RN2,"wide shelf, country in the training sets",20,17.43,15.68,19.29
+narrow shelves only (RN),RN2,shelf below 50 km,51,29.13,33.26,35.53
+narrow shelves only (RN),RN2,shelf 50 to 100 km,12,28.15,28.79,32.51
+narrow shelves only (RN),RN2,all 84,84,24.36,25.52,28.69
+narrow shelves only (RN),RN3,wide shelf (100 km or more),21,15.52,11.18,15.34
+narrow shelves only (RN),RN3,other test gauges,63,26.73,30.53,33.89
+narrow shelves only (RN),RN3,"wide shelf, country in the training sets",20,15.89,11.76,16.07
+narrow shelves only (RN),RN3,shelf below 50 km,51,27.23,31.65,34.5
+narrow shelves only (RN),RN3,shelf 50 to 100 km,12,25.43,27.29,32.25
+narrow shelves only (RN),RN3,all 84,84,22.53,23.19,27.07
+"same countries, any shelf (RK)",RK1,wide shelf (100 km or more),21,20.94,22.19,24.39
+"same countries, any shelf (RK)",RK1,other test gauges,63,25.74,27.3,31.32
+"same countries, any shelf (RK)",RK1,"wide shelf, country in the training sets",20,21.69,23.32,25.5
+"same countries, any shelf (RK)",RK1,shelf below 50 km,51,25.43,28.27,31.62
+"same countries, any shelf (RK)",RK1,shelf 50 to 100 km,12,26.54,24.5,30.53
+"same countries, any shelf (RK)",RK1,all 84,84,23.94,25.36,28.77
+"same countries, any shelf (RK)",RK2,wide shelf (100 km or more),21,19.45,20.96,24.05
+"same countries, any shelf (RK)",RK2,other test gauges,63,26.92,29.24,32.68
+"same countries, any shelf (RK)",RK2,"wide shelf, country in the training sets",20,19.99,21.98,25.09
+"same countries, any shelf (RK)",RK2,shelf below 50 km,51,26.88,29.69,32.8
+"same countries, any shelf (RK)",RK2,shelf 50 to 100 km,12,27.01,27.93,32.35
+"same countries, any shelf (RK)",RK2,all 84,84,24.12,26.1,29.51
+"same countries, any shelf (RK)",RK3,wide shelf (100 km or more),21,22.51,27.04,29.15
+"same countries, any shelf (RK)",RK3,other test gauges,63,28.77,31.2,34.41
+"same countries, any shelf (RK)",RK3,"wide shelf, country in the training sets",20,23.17,28.15,30.14
+"same countries, any shelf (RK)",RK3,shelf below 50 km,51,28.45,31.85,34.71
+"same countries, any shelf (RK)",RK3,shelf 50 to 100 km,12,29.61,29.29,33.61
+"same countries, any shelf (RK)",RK3,all 84,84,26.42,29.62,32.48
+"diverse, 49 to 51 countries (C1-C5)",C1,wide shelf (100 km or more),21,22.65,27.51,29.96
+"diverse, 49 to 51 countries (C1-C5)",C1,other test gauges,63,25.61,29.24,32.15
+"diverse, 49 to 51 countries (C1-C5)",C1,"wide shelf, country in the training sets",20,22.86,27.89,30.49
+"diverse, 49 to 51 countries (C1-C5)",C1,shelf below 50 km,51,24.65,29.21,31.96
+"diverse, 49 to 51 countries (C1-C5)",C1,shelf 50 to 100 km,12,28.09,29.34,32.67
+"diverse, 49 to 51 countries (C1-C5)",C1,all 84,84,24.5,28.58,31.35
+"diverse, 49 to 51 countries (C1-C5)",C2,wide shelf (100 km or more),21,24.75,30.11,32.33
+"diverse, 49 to 51 countries (C1-C5)",C2,other test gauges,63,27.19,29.96,33.13
+"diverse, 49 to 51 countries (C1-C5)",C2,"wide shelf, country in the training sets",20,25.1,30.41,32.84
+"diverse, 49 to 51 countries (C1-C5)",C2,shelf below 50 km,51,26.65,30.11,33.13
+"diverse, 49 to 51 countries (C1-C5)",C2,shelf 50 to 100 km,12,28.6,29.54,33.12
+"diverse, 49 to 51 countries (C1-C5)",C2,all 84,84,26.27,30.02,32.84
+"diverse, 49 to 51 countries (C1-C5)",C3,wide shelf (100 km or more),21,24.12,30.0,31.71
+"diverse, 49 to 51 countries (C1-C5)",C3,other test gauges,63,27.17,29.01,32.45
+"diverse, 49 to 51 countries (C1-C5)",C3,"wide shelf, country in the training sets",20,24.55,30.47,32.3
+"diverse, 49 to 51 countries (C1-C5)",C3,shelf below 50 km,51,26.58,28.69,31.94
+"diverse, 49 to 51 countries (C1-C5)",C3,shelf 50 to 100 km,12,28.73,29.94,33.83
+"diverse, 49 to 51 countries (C1-C5)",C3,all 84,84,26.03,29.39,32.18
+"diverse, 49 to 51 countries (C1-C5)",C4,wide shelf (100 km or more),21,22.89,28.99,31.33
+"diverse, 49 to 51 countries (C1-C5)",C4,other test gauges,63,23.44,23.41,28.17
+"diverse, 49 to 51 countries (C1-C5)",C4,"wide shelf, country in the training sets",20,23.23,29.29,31.87
+"diverse, 49 to 51 countries (C1-C5)",C4,shelf below 50 km,51,21.2,21.1,25.79
+"diverse, 49 to 51 countries (C1-C5)",C4,shelf 50 to 100 km,12,29.27,30.14,34.5
+"diverse, 49 to 51 countries (C1-C5)",C4,all 84,84,23.23,25.53,29.33
+"diverse, 49 to 51 countries (C1-C5)",C5,wide shelf (100 km or more),21,22.63,27.63,28.7
+"diverse, 49 to 51 countries (C1-C5)",C5,other test gauges,63,24.96,27.7,31.36
+"diverse, 49 to 51 countries (C1-C5)",C5,"wide shelf, country in the training sets",20,22.84,28.01,29.12
+"diverse, 49 to 51 countries (C1-C5)",C5,shelf below 50 km,51,24.36,28.49,31.64
+"diverse, 49 to 51 countries (C1-C5)",C5,shelf 50 to 100 km,12,26.52,25.39,30.62
+"diverse, 49 to 51 countries (C1-C5)",C5,all 84,84,24.08,27.67,30.38
+USA and Japan (C6-C10),C6,wide shelf (100 km or more),21,-6.05,-11.95,-4.04
+USA and Japan (C6-C10),C6,other test gauges,63,4.04,-3.83,6.59
+USA and Japan (C6-C10),C6,"wide shelf, country in the training sets",20,-5.91,-11.67,-3.41
+USA and Japan (C6-C10),C6,shelf below 50 km,51,2.17,-5.29,4.75
+USA and Japan (C6-C10),C6,shelf 50 to 100 km,12,8.9,0.4,11.49
+USA and Japan (C6-C10),C6,all 84,84,0.26,-6.91,2.68
+USA and Japan (C6-C10),C7,wide shelf (100 km or more),21,-6.9,-1.02,2.99
+USA and Japan (C6-C10),C7,other test gauges,63,0.43,10.09,13.06
+USA and Japan (C6-C10),C7,"wide shelf, country in the training sets",20,-6.81,-1.17,3.15
+USA and Japan (C6-C10),C7,shelf below 50 km,51,-1.84,9.2,11.88
+USA and Japan (C6-C10),C7,shelf 50 to 100 km,12,6.33,12.66,16.18
+USA and Japan (C6-C10),C7,all 84,84,-2.32,5.88,9.36
+USA and Japan (C6-C10),C8,wide shelf (100 km or more),21,-21.22,-13.38,-7.57
+USA and Japan (C6-C10),C8,other test gauges,63,-0.26,5.93,11.48
+USA and Japan (C6-C10),C8,"wide shelf, country in the training sets",20,-20.92,-13.15,-6.98
+USA and Japan (C6-C10),C8,shelf below 50 km,51,-2.85,4.19,9.31
+USA and Japan (C6-C10),C8,shelf 50 to 100 km,12,6.49,10.97,17.25
+USA and Japan (C6-C10),C8,all 84,84,-8.12,-1.39,4.48
+USA and Japan (C6-C10),C9,wide shelf (100 km or more),21,-10.1,-2.82,2.27
+USA and Japan (C6-C10),C9,other test gauges,63,0.09,6.1,12.23
+USA and Japan (C6-C10),C9,"wide shelf, country in the training sets",20,-10.32,-3.12,2.38
+USA and Japan (C6-C10),C9,shelf below 50 km,51,-1.43,5.09,10.88
+USA and Japan (C6-C10),C9,shelf 50 to 100 km,12,4.07,9.05,15.83
+USA and Japan (C6-C10),C9,all 84,84,-3.73,2.72,8.57
+USA and Japan (C6-C10),C10,wide shelf (100 km or more),21,-15.7,-15.79,-9.1
+USA and Japan (C6-C10),C10,other test gauges,63,2.42,-1.44,5.32
+USA and Japan (C6-C10),C10,"wide shelf, country in the training sets",20,-15.5,-15.15,-8.25
+USA and Japan (C6-C10),C10,shelf below 50 km,51,-0.14,-3.69,2.7
+USA and Japan (C6-C10),C10,shelf 50 to 100 km,12,9.08,5.07,12.31
+USA and Japan (C6-C10),C10,all 84,84,-4.38,-6.89,0.02

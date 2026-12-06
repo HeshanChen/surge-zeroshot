@@ -1,0 +1,72 @@
+  ...20/84 stations
+  ...40/84 stations
+  ...60/84 stations
+  ...80/84 stations
+
+==================== eval_full [lstmq_rev1_S0_seacells_cont]  n=84 gauges ====================
+[W] Window continuity: 270657 windows; 191139 fully continuous (70.6%); target span broken in 25199 (9.3%); 8-h lead not 8 real hours in 6195 (2.3%). Evaluated on continuous windows only.
+
+[A] Full-distribution per-lead (mean across gauges):
+  lead      mdlRMSE  skill%   NNSE  mdlMAE
+  L=4         3.87     26%  0.822    2.84
+  L=6         4.29     30%  0.794    3.14
+  L=8         4.48     31%  0.783    3.29
+  L=10        4.57     30%  0.776    3.38
+  L=12        4.65     28%  0.771    3.46
+  L=24        5.20     35%  0.728    3.91
+  L=36        5.88     39%  0.677    4.46
+  L=48        6.17     40%  0.657    4.70
+  pooled       5.32     37%  0.718
+  >> Ebel @L=8h (m): RMSE 0.045  MAE 0.033  NNSE 0.783
+
+[B] Extreme — window-level (48h window contains surge>=thr):
+  thr      #win  mdlRMSE  perRMSE  skill
+  p99     13233    10.59    19.59    46%
+  p99.5    7343    11.72    21.62    46%
+  p99.9    1776    15.19    27.54    45%
+    timestep-level (high-water hours, surge>=thr):
+  p99     76921    15.36    29.29    48%
+  p99.5   37715    17.99    33.81    47%
+  p99.9    7492    26.44    45.67    42%
+
+[B] Peak amplitude (true peak hour of p99.9 windows, n=1776): true 50.2cm
+  model  : bias -20.63  under 96%  MAE 20.91  capture 0.59
+  persist: bias -37.83  MAE 37.92  capture 0.25
+
+[B] Lead-time skill on p99.9 windows:
+  L= 4h: mdl 14.50  pers 20.73  skill +30%
+  L= 6h: mdl 16.68  pers 25.14  skill +34%
+  L= 8h: mdl 15.66  pers 25.20  skill +38%
+  L=10h: mdl 14.46  pers 23.62  skill +39%
+  L=12h: mdl 13.22  pers 21.91  skill +40%
+  L=24h: mdl 13.24  pers 25.26  skill +48%
+  L=36h: mdl 15.96  pers 30.54  skill +48%
+  L=48h: mdl 15.39  pers 29.51  skill +48%
+
+[C] Peak-capture by peak-lead-position (n per bucket):
+  peak at  1-6 h: n= 267  model capture 0.73  persist 0.66
+  peak at  7-12h: n= 204  model capture 0.58  persist 0.33
+  peak at 13-24h: n= 423  model capture 0.58  persist 0.22
+  peak at 25-48h: n= 882  model capture 0.55  persist 0.12
+
+[D] Quantile section (v5). Pre-registered gates: tail-cov>=0.90, q99 peak capture>=0.6, sharpness ratio>=2, point non-inferior to v1.
+  coverage overall : q90 0.884 (nominal .90) | q99 0.984 (nominal .99)
+  TAIL coverage (hours y>=p99): q99 0.759   (tail collapse if << .90)
+  sharpness (q99-point): storm 15.67 cm | calm 10.80 cm | ratio 1.45  (constant envelope if ~1)
+  crossing rate (q90>q99): 0.0000
+  q99 peak-hour envelope capture (p99.9 windows, n=1776): 0.92   (point 0.59, persist 0.25)
+    peak at  1-6 h: q99 capture 1.01  (point 0.73)
+    peak at  7-12h: q99 capture 0.90  (point 0.58)
+    peak at 13-24h: q99 capture 0.92  (point 0.58)
+    peak at 25-48h: q99 capture 0.91  (point 0.55)
+  EVENT-LEVEL peak coverage: q99 at the true peak hour >= true peak in 41.9% of p99.9 windows (n=1776); q99 within 10% below the peak or above: 56.6%
+    peak at  1-6 h: covered 61.8%  (n=267)
+    peak at  7-12h: covered 42.6%  (n=204)
+    peak at 13-24h: covered 39.0%  (n=423)
+    peak at 25-48h: covered 37.1%  (n=882)
+  hourly q90 / q99 coverage by lead: L1: 0.897/0.988 | L4: 0.891/0.986 | L8: 0.887/0.986 | L12: 0.887/0.985 | L24: 0.891/0.985 | L48: 0.881/0.983
+wrote outputs/rev1/dump_S0_seacells.npz (191139 windows; issue = hours since 1970-01-01 UTC of the last context hour; cm)
+
+wrote outputs/eval_full_lstmq_rev1_S0_seacells_cont.csv
+done
+sea-cell forcing used at 75 of 84 test gauges

@@ -1,0 +1,19 @@
+group,gauges,lead,narrow shelves only (RN),narrow shelves only (RN) mean,"same countries, any shelf (RK)","same countries, any shelf (RK) mean","diverse, 49 to 51 countries (C1-C5)","diverse, 49 to 51 countries (C1-C5) mean",USA and Japan (C6-C10),USA and Japan (C6-C10) mean,RK minus RN,lo,hi,separated,runs
+wide shelf (100 km or more),21,8 h,15.5 to 16.9,16.07,19.5 to 22.5,20.97,22.6 to 24.8,23.41,-21.2 to -6.1,-11.99,4.9,2.23,9.28,RK above RN,3 and 3
+wide shelf (100 km or more),21,24 h,11.2 to 14.7,13.03,21.0 to 27.0,23.4,27.5 to 30.1,28.85,-15.8 to -1.0,-8.99,10.37,2.86,24.08,RK above RN,3 and 3
+wide shelf (100 km or more),21,all leads,15.3 to 18.3,16.97,24.1 to 29.2,25.87,28.7 to 32.3,30.81,-9.1 to 3.0,-3.09,8.89,2.55,20.61,RK above RN,3 and 3
+other test gauges,63,8 h,26.7 to 28.9,27.82,25.7 to 28.8,27.14,23.4 to 27.2,25.67,-0.3 to 4.0,1.34,-0.68,-2.6,1.15,no,3 and 3
+other test gauges,63,24 h,30.5 to 32.1,31.23,27.3 to 31.2,29.25,23.4 to 30.0,27.86,-3.8 to 10.1,3.37,-1.98,-5.36,0.22,no,3 and 3
+other test gauges,63,all leads,33.9 to 34.7,34.29,31.3 to 34.4,32.8,28.2 to 33.1,31.45,5.3 to 13.1,9.74,-1.49,-4.01,0.37,no,3 and 3
+"wide shelf, country in the training sets",20,8 h,15.9 to 17.4,16.55,20.0 to 23.2,21.62,22.8 to 25.1,23.72,-20.9 to -5.9,-11.89,5.07,2.31,9.52,RK above RN,3 and 3
+"wide shelf, country in the training sets",20,24 h,11.8 to 15.7,13.76,22.0 to 28.1,24.48,27.9 to 30.5,29.21,-15.1 to -1.2,-8.85,10.72,2.93,24.49,RK above RN,3 and 3
+"wide shelf, country in the training sets",20,all leads,16.1 to 19.3,17.76,25.1 to 30.1,26.91,29.1 to 32.8,31.32,-8.3 to 3.1,-2.62,9.15,2.55,20.85,RK above RN,3 and 3
+shelf below 50 km,51,8 h,27.2 to 29.1,28.03,25.4 to 28.5,26.92,21.2 to 26.6,24.69,-2.9 to 2.2,-0.82,-1.11,-2.81,0.64,no,3 and 3
+shelf below 50 km,51,24 h,31.4 to 33.3,32.12,28.3 to 31.9,29.94,21.1 to 30.1,27.52,-5.3 to 9.2,1.9,-2.18,-6.3,0.37,no,3 and 3
+shelf below 50 km,51,all leads,34.5 to 35.5,34.85,31.6 to 34.7,33.04,25.8 to 33.1,30.89,2.7 to 11.9,7.9,-1.81,-4.87,0.23,no,3 and 3
+shelf 50 to 100 km,12,8 h,25.4 to 28.3,27.29,26.5 to 29.6,27.72,26.5 to 29.3,28.24,4.1 to 9.1,6.98,0.43,-2.76,2.79,no,3 and 3
+shelf 50 to 100 km,12,24 h,27.3 to 29.8,28.64,24.5 to 29.3,27.24,25.4 to 30.1,28.87,0.4 to 12.7,7.63,-1.4,-3.74,0.26,no,3 and 3
+shelf 50 to 100 km,12,all leads,32.2 to 33.6,32.79,30.5 to 33.6,32.16,30.6 to 34.5,32.95,11.5 to 17.3,14.61,-0.63,-2.99,1.01,no,3 and 3
+all 84,84,8 h,22.5 to 24.4,23.41,23.9 to 26.4,24.83,23.2 to 26.3,24.82,-8.1 to 0.3,-3.66,1.41,-0.71,3.58,no,3 and 3
+all 84,84,24 h,23.2 to 25.5,24.32,25.4 to 29.6,27.03,25.5 to 30.0,28.24,-6.9 to 5.9,-1.32,2.7,-1.78,8.13,no,3 and 3
+all 84,84,all leads,27.1 to 28.7,27.93,28.8 to 32.5,30.25,29.3 to 32.8,31.22,0.0 to 9.4,5.02,2.33,-1.23,6.83,RK above RN,3 and 3

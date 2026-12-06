@@ -1,0 +1,15 @@
+forcing,envelope,hourly_coverage_all,hourly_coverage_8h,hourly_coverage_24h,hourly_coverage_48h,pinball_cm,pinball_vs_control_pct,pinball_lo,pinball_hi,gauges_lower_pinball,mean_height_above_control_q99_cm,storm windows (99.9th percentile),"covers the peak, % (99.9th percentile)",minus control (99.9th percentile),minus control lo (99.9th percentile),minus control hi (99.9th percentile),envelope / true peak (99.9th percentile),storm windows (99th percentile),"covers the peak, % (99th percentile)",minus control (99th percentile),minus control lo (99th percentile),minus control hi (99th percentile),envelope / true peak (99th percentile),peak capture control,peak capture ensemble mean,peak capture largest member,peak capture reanalysis,gauges with storm windows
+as archived,control q99,0.9829,0.9874,0.9823,0.9809,0.1645,0.0,0.0,0.0,0/70,0.0,142.0,43.662,0.0,0.0,0.0,1.0499,1033.0,60.5034,0.0,0.0,0.0,1.164,,,,,
+as archived,mean q99,0.9832,0.9872,0.9831,0.9812,0.1637,0.5161,0.2743,0.7359,49/70,0.0318,142.0,43.662,0.0,-2.0551,2.1277,1.0377,1033.0,60.8906,0.3872,-0.4344,1.168,1.1608,,,,,
+as archived,mixture,0.9841,0.9877,0.9841,0.983,0.1624,1.2507,0.8125,1.704,47/70,0.2408,142.0,46.4789,2.8169,0.0,5.7971,1.0722,1033.0,62.5363,2.0329,0.4162,3.4083,1.1952,,,,,
+as archived,largest q99,0.988,0.9893,0.9886,0.9878,0.1616,1.7422,0.0354,3.741,37/70,1.1436,142.0,54.2254,10.5634,6.015,14.7887,1.1346,1033.0,67.0862,6.5828,4.9866,7.9778,1.2628,,,,,
+as archived,reanalysis q99,0.9845,0.9871,0.9855,0.9829,0.1528,7.0923,5.1375,9.6918,54/70,-0.5364,142.0,48.5915,4.9296,-3.15,13.6722,1.006,1033.0,61.4714,0.9681,-3.598,5.7604,1.1019,,,,,
+as archived,point forecasts at the peak hour (99.9th percentile),,,,,,,,,,,142.0,,,,,,,,,,,,0.6853,0.6735,0.7585,0.65,35.0
+as archived,point forecasts at the peak hour (99th percentile),,,,,,,,,,,,,,,,,1033.0,,,,,,0.6997,0.696,0.7826,0.6587,61.0
+mapped,control q99,0.9819,0.9855,0.9822,0.9802,0.1586,0.0,0.0,0.0,0/70,0.0,142.0,33.8028,0.0,0.0,0.0,0.9195,1033.0,53.243,0.0,0.0,0.0,1.0299,,,,,
+mapped,mean q99,0.982,0.9858,0.9826,0.981,0.158,0.4242,-0.0025,0.7469,44/70,0.0187,142.0,34.507,0.7042,-1.3889,3.4483,0.9098,1033.0,53.4366,0.1936,-0.6093,0.9865,1.0283,,,,,
+mapped,mixture,0.9828,0.9859,0.9836,0.9825,0.1561,1.5665,0.9156,2.1073,52/70,0.1493,142.0,35.2113,1.4085,-1.1905,4.2744,0.9349,1033.0,55.2759,2.0329,0.5524,3.6967,1.0527,,,,,
+mapped,largest q99,0.987,0.9886,0.9877,0.9874,0.1527,3.7677,2.1595,5.5868,48/70,0.8662,142.0,42.2535,8.4507,5.7376,11.5608,0.9832,1033.0,60.0194,6.7764,4.6262,9.3592,1.1063,,,,,
+mapped,reanalysis q99,0.9845,0.9871,0.9855,0.9829,0.1528,3.6544,1.8739,5.9369,48/70,0.2971,142.0,48.5915,14.7887,8.5461,20.6113,1.006,1033.0,61.4714,8.2285,2.9701,13.8254,1.1019,,,,,
+mapped,point forecasts at the peak hour (99.9th percentile),,,,,,,,,,,142.0,,,,,,,,,,,,0.5888,0.5792,0.6419,0.65,35.0
+mapped,point forecasts at the peak hour (99th percentile),,,,,,,,,,,,,,,,,1033.0,,,,,,0.6076,0.6055,0.6714,0.6587,61.0

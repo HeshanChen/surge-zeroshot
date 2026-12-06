@@ -1,0 +1,57 @@
+OMP: Warning #179: Function Can't set size of /tmp file failed:
+1612 earthquakes of M >= 7 in the catalogue; 425 matched to a probable or definite NCEI tsunami; 820 NCEI events and 34,237 run-ups read
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+W20261204 17:41:41.160490 651718656 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.l1dcachesize'. Detail: [errno 1] Operation not permitted
+W20261204 17:41:41.160542 651718656 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.l2cachesize'. Detail: [errno 1] Operation not permitted
+W20261204 17:41:41.160555 651718656 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.l3cachesize'. Detail: [errno 1] Operation not permitted
+W20261204 17:41:41.160573 651718656 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.neon'. Detail: [errno 1] Operation not permitted
+
+all gauges: 879 gauges, 123,366,766 joined hours; masked 1,279,446 (1.04%): run-up near 31.4%, tsunami elsewhere 46.5%, no tsunami in the catalogue 22.1%
+   hours at or above the 99.9th percentile: 123,805; masked 1,656 (1.34%): run-up near 742, tsunami elsewhere 730, no tsunami 184; gauges losing more than 10% of these hours: 32, more than 25%: 4
+
+train: 756 gauges, 106,345,326 joined hours; masked 1,074,419 (1.01%): run-up near 30.4%, tsunami elsewhere 47.3%, no tsunami in the catalogue 22.3%
+   hours at or above the 99.9th percentile: 106,722; masked 1,340 (1.26%): run-up near 566, tsunami elsewhere 604, no tsunami 170; gauges losing more than 10% of these hours: 27, more than 25%: 2
+
+val: 39 gauges, 5,356,030 joined hours; masked 66,371 (1.24%): run-up near 33.4%, tsunami elsewhere 46.6%, no tsunami in the catalogue 20.0%
+   hours at or above the 99.9th percentile: 5,375; masked 83 (1.54%): run-up near 21, tsunami elsewhere 58, no tsunami 4; gauges losing more than 10% of these hours: 1, more than 25%: 1
+
+test: 84 gauges, 11,665,410 joined hours; masked 138,656 (1.19%): run-up near 38.8%, tsunami elsewhere 39.9%, no tsunami in the catalogue 21.3%
+   hours at or above the 99.9th percentile: 11,708; masked 233 (1.99%): run-up near 155, tsunami elsewhere 68, no tsunami 10; gauges losing more than 10% of these hours: 4, more than 25%: 1
+
+gauges losing the largest share of their 99.9th-percentile hours:
+                                stn  fold  p999_hours  p999_masked  p999_masked_pct  p999_masked_runup_near  p999_masked_tsunami_elsewhere  p999_masked_no_tsunami
+         hiron_point-134a-bgd-uhslc   val          35           31             88.6                       0                             31                       0
+         monbetsu-hd01-jpn-jodc_jcg train          18            8             44.4                       0                              8                       0
+          onahama-ma12-jpn-jodc_jma  test         166           51             30.7                      51                              0                       0
+            vung_tau-383a-vnm-uhslc train          27            8             29.6                       0                              8                       0
+         key_west_fl-242a-usa-uhslc train          97           22             22.7                       0                             22                       0
+        pointe_pitre-272a-fra-uhslc train         103           22             21.4                       0                             22                       0
+      virginia_key-8723214-usa-noaa train         118           25             21.2                       0                             25                       0
+rough_and_ready_island-rri-usa-cdwr train         177           36             20.3                      36                              0                       0
+          vaca_key-8723970-usa-noaa train          76           14             18.4                       0                             14                       0
+              saipan-028b-usa-uhslc train         140           25             17.9                      11                             12                       2
+       ko_taphao_noi-148a-tha-uhslc train         163           27             16.6                       2                             18                       7
+           kahului-1615680-usa-noaa train         189           29             15.3                      29                              0                       0
+
+Vung Tau, the masked earthquakes that remove 99.9th-percentile hours:
+      quake_time  mag  quake_km  ncei_event               cls  masked_hours  masked_p999_hours  max_surge_cm_in_window
+2000-11-16 04:54  8.0      5241      2352.0 tsunami elsewhere           170                  4                    42.6
+2000-05-04 04:21  7.6      2225      2338.0 tsunami elsewhere            98                  3                    42.7
+2000-06-18 14:44  7.9      2887      2341.0 tsunami elsewhere            98                  1                    34.5
+stn                            vung_tau-383a-vnm-uhslc
+fold                                             train
+hours                                            26295
+p999_hours                                          27
+masked                                             758
+masked_runup_near                                    0
+masked_tsunami_elsewhere                           464
+masked_no_tsunami                                  294
+p999_masked                                          8
+p999_masked_runup_near                               0
+p999_masked_tsunami_elsewhere                        8
+p999_masked_no_tsunami                               0
+p999_masked_pct                                   29.6
+
+pairs (gauge, earthquake): 11,045; with a run-up near the gauge 3,731, tsunami elsewhere 4,545, no tsunami 2,769
+
+wrote outputs/rev1/seismic_mask_check.csv, seismic_mask_pairs.csv and catalog/rev1_seismic_confirmed_pairs.csv

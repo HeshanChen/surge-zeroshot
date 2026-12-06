@@ -1,0 +1,9 @@
+,windows,8 h,24 h,all leads,storm windows,storm 8 h,storm 24 h,"storm 8 h, pooled over windows",peak capture,q99 covers peak (%),evaluation
+S0,170955.0,30.3003,34.4027,37.2764,1585.0,35.768,45.1634,40.156,0.5863,41.2618,a: manuscript mask at test
+A1,170955.0,30.5828,34.2152,36.9119,1585.0,38.3157,46.7731,40.5701,0.5901,44.4795,a: manuscript mask at test
+A2,170955.0,30.7095,34.6761,37.4906,1585.0,35.2112,45.8579,40.0297,0.59,43.9117,a: manuscript mask at test
+A3,170955.0,30.1903,33.5958,36.3311,1585.0,34.9394,46.6303,38.9826,0.5719,43.2177,a: manuscript mask at test
+M1,170955.0,29.8014,34.154,36.8656,1585.0,35.1634,45.8855,37.8126,0.5931,42.0189,a: manuscript mask at test
+"S0, confirmed mask at test",174819.0,31.1106,34.321,37.3908,1653.0,35.0425,44.973,40.5498,0.5942,42.2263,b: confirmed mask at test
+"A1, confirmed mask at test",174819.0,30.5963,34.1092,36.8972,1653.0,35.3938,46.1287,39.0816,0.5907,43.6177,b: confirmed mask at test
+"M1, confirmed mask at test",174819.0,30.4887,34.1749,37.0429,1653.0,34.7254,46.5004,40.0913,0.5988,42.5892,b: confirmed mask at test

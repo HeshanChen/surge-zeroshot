@@ -1,0 +1,21 @@
+device mps | split exp_split_final.csv | tag '_rev1_D1'
+rev1 switches: seed 1 | exclude_years None | zero_precip True | max_stations 0 | max_steps 0 | torch 2.12.0.dev20260223 numpy 1.26.4 pandas 2.2.0
+train windows 410853 | LAM_Q 1.0
+params 6.35M
+budget: 12 epochs x 6419 steps/epoch = 77028 optimizer steps
+epoch 0 (fresh=persistence): pooled 9.15/9.15 | @8h 7.43/7.43 | ptcap 0.30 q99cap 0.30 cov99 0.502
+ep 1/12 loss 0.757(Lg0.624 Lq0.133) 565s
+ep 2/12 loss 2.818(Lg2.641 Lq0.177) 1093s
+ep 3/12 loss 0.656(Lg0.530 Lq0.126) | pooled 6.51/9.15 | @8h 5.46/7.43 skill +27% | ptcap 0.50 q99cap 0.93 cov99 0.990 <- BEST@8h(val) 1660s
+ep 4/12 loss 0.473(Lg0.360 Lq0.113) 2182s
+ep 5/12 loss 0.833(Lg0.712 Lq0.121) 2703s
+ep 6/12 loss 0.549(Lg0.440 Lq0.109) | pooled 6.24/9.15 | @8h 5.33/7.43 skill +28% | ptcap 0.52 q99cap 0.93 cov99 0.986 <- BEST@8h(val) 3262s
+ep 7/12 loss 0.530(Lg0.419 Lq0.111) 3781s
+ep 8/12 loss 0.625(Lg0.499 Lq0.126) 4301s
+ep 9/12 loss 0.559(Lg0.447 Lq0.113) | pooled 6.00/9.15 | @8h 5.05/7.43 skill +32% | ptcap 0.54 q99cap 0.92 cov99 0.983 <- BEST@8h(val) 4858s
+ep 10/12 loss 0.385(Lg0.289 Lq0.096) 5377s
+ep 11/12 loss 0.457(Lg0.352 Lq0.105) 5896s
+ep 12/12 loss 0.407(Lg0.310 Lq0.097) | pooled 6.01/9.15 | @8h 5.04/7.43 skill +32% | ptcap 0.53 q99cap 0.89 cov99 0.981 <- BEST@8h(val) 6307s
+
+BEST val RMSE@8h 5.04cm -> outputs/baseline_lstmq_rev1_D1_best.pt (last-epoch weights: baseline_lstmq_rev1_D1.pt)
+Verdict: python scripts/eval_full.py --model lstmq --ckpt outputs/baseline_lstmq_best.pt --residual --tag lstmq_best

@@ -1,0 +1,39 @@
+check,row,gauges,skill_A,skill_B,skill_difference_points,lo,hi,rmse_A_cm,rmse_B_cm,rmse_lower_in_A_pct,rmse_lo,rmse_hi,gauges_A_lower_rmse,windows_A,windows_B
+"ocean cell (A) against default cell (B), the 64 gauges with identical windows",4 h,64,26.29,26.15,0.14,-0.02,0.28,3.726,3.733,0.19,-0.03,0.38,25.0,148068,148068
+"ocean cell (A) against default cell (B), the 64 gauges with identical windows",8 h,64,30.6,30.41,0.19,-0.04,0.4,4.244,4.255,0.27,-0.06,0.57,34.0,148068,148068
+"ocean cell (A) against default cell (B), the 64 gauges with identical windows",12 h,64,25.71,25.54,0.16,-0.11,0.38,4.43,4.44,0.22,-0.14,0.49,31.0,148068,148068
+"ocean cell (A) against default cell (B), the 64 gauges with identical windows",24 h,64,32.68,32.59,0.09,-0.19,0.29,4.967,4.974,0.13,-0.27,0.44,27.0,148068,148068
+"ocean cell (A) against default cell (B), the 64 gauges with identical windows",48 h,64,37.7,37.69,0.01,-0.18,0.11,5.942,5.943,0.01,-0.27,0.18,28.0,148068,148068
+"ocean cell (A) against default cell (B), the 64 gauges with identical windows",all leads,64,35.51,35.47,0.05,-0.15,0.18,5.099,5.103,0.07,-0.23,0.28,29.0,148068,148068
+"ocean cell (A) against default cell (B), the 64 gauges with identical windows","storm windows, 8 h",61,35.08,35.68,-0.6,-0.9,-0.26,9.767,9.676,-0.93,-1.52,-0.39,18.0,146306,146306
+"ocean cell (A) against default cell (B), the 64 gauges with identical windows","storm windows, 24 h",61,42.7,43.59,-0.88,-2.06,0.15,10.86,10.692,-1.57,-3.42,0.26,28.0,146306,146306
+"ocean cell (A) against default cell (B), the 55 of them with another ocean cell",4 h,55,27.31,27.16,0.15,-0.02,0.31,3.927,3.935,0.21,-0.03,0.42,25.0,131208,131208
+"ocean cell (A) against default cell (B), the 55 of them with another ocean cell",8 h,55,31.92,31.71,0.21,-0.04,0.44,4.426,4.44,0.3,-0.06,0.63,34.0,131208,131208
+"ocean cell (A) against default cell (B), the 55 of them with another ocean cell",12 h,55,27.09,26.91,0.18,-0.12,0.41,4.601,4.612,0.25,-0.16,0.56,31.0,131208,131208
+"ocean cell (A) against default cell (B), the 55 of them with another ocean cell",24 h,55,34.52,34.43,0.1,-0.21,0.34,5.128,5.135,0.15,-0.32,0.51,27.0,131208,131208
+"ocean cell (A) against default cell (B), the 55 of them with another ocean cell",48 h,55,39.39,39.38,0.01,-0.2,0.12,6.142,6.143,0.02,-0.33,0.2,28.0,131208,131208
+"ocean cell (A) against default cell (B), the 55 of them with another ocean cell",all leads,55,37.1,37.05,0.05,-0.16,0.2,5.29,5.294,0.08,-0.27,0.32,29.0,131208,131208
+"ocean cell (A) against default cell (B), the 55 of them with another ocean cell","storm windows, 8 h",53,34.4,35.04,-0.64,-0.95,-0.28,10.651,10.547,-0.99,-1.61,-0.42,18.0,129706,129706
+"ocean cell (A) against default cell (B), the 55 of them with another ocean cell","storm windows, 24 h",53,43.18,44.16,-0.98,-2.26,0.17,11.13,10.937,-1.76,-3.77,0.3,28.0,129706,129706
+"ocean cell (A) against default cell (B), the 30 of them whose ocean-cell wind is more than 1.25 times the default",4 h,30,25.9,25.71,0.19,-0.04,0.4,4.032,4.043,0.26,-0.06,0.52,13.0,71790,71790
+"ocean cell (A) against default cell (B), the 30 of them whose ocean-cell wind is more than 1.25 times the default",8 h,30,31.12,30.96,0.16,-0.15,0.42,4.622,4.633,0.23,-0.22,0.59,18.0,71790,71790
+"ocean cell (A) against default cell (B), the 30 of them whose ocean-cell wind is more than 1.25 times the default",12 h,30,27.16,26.99,0.17,-0.21,0.44,4.788,4.799,0.23,-0.3,0.59,17.0,71790,71790
+"ocean cell (A) against default cell (B), the 30 of them whose ocean-cell wind is more than 1.25 times the default",24 h,30,34.33,34.28,0.05,-0.36,0.32,5.399,5.402,0.07,-0.54,0.48,16.0,71790,71790
+"ocean cell (A) against default cell (B), the 30 of them whose ocean-cell wind is more than 1.25 times the default",48 h,30,38.51,38.65,-0.13,-0.49,0.1,6.488,6.473,-0.22,-0.79,0.17,14.0,71790,71790
+"ocean cell (A) against default cell (B), the 30 of them whose ocean-cell wind is more than 1.25 times the default",all leads,30,36.63,36.65,-0.01,-0.3,0.18,5.532,5.53,-0.02,-0.48,0.28,17.0,71790,71790
+"ocean cell (A) against default cell (B), the 30 of them whose ocean-cell wind is more than 1.25 times the default","storm windows, 8 h",28,32.34,33.45,-1.12,-2.33,0.15,12.939,12.725,-1.68,-3.62,0.24,8.0,70288,70288
+"ocean cell (A) against default cell (B), the 30 of them whose ocean-cell wind is more than 1.25 times the default","storm windows, 24 h",28,38.81,40.38,-1.57,-3.23,0.2,13.743,13.391,-2.63,-5.25,0.33,15.0,70288,70288
+"NOT paired: the 20 gauges whose ocean-cell file has other missing hours, each evaluation on its own windows",4 h,20,27.07,27.35,,,,,,,,,,43071,22887
+"NOT paired: the 20 gauges whose ocean-cell file has other missing hours, each evaluation on its own windows",8 h,20,32.39,30.02,,,,,,,,,,43071,22887
+"NOT paired: the 20 gauges whose ocean-cell file has other missing hours, each evaluation on its own windows",12 h,20,32.01,30.72,,,,,,,,,,43071,22887
+"NOT paired: the 20 gauges whose ocean-cell file has other missing hours, each evaluation on its own windows",24 h,20,40.59,38.75,,,,,,,,,,43071,22887
+"NOT paired: the 20 gauges whose ocean-cell file has other missing hours, each evaluation on its own windows",48 h,20,45.84,43.99,,,,,,,,,,43071,22887
+"NOT paired: the 20 gauges whose ocean-cell file has other missing hours, each evaluation on its own windows",all leads,20,42.26,41.61,,,,,,,,,,43071,22887
+"windows from 2017 on (A) against windows before 2017 (B), gauges with both",4 h,70,23.18,25.98,-2.81,-6.68,-0.34,3.721,3.738,0.44,-4.07,3.93,38.0,26128,112254
+"windows from 2017 on (A) against windows before 2017 (B), gauges with both",8 h,70,28.02,30.78,-2.77,-5.63,-0.68,4.456,4.401,-1.25,-4.8,2.48,40.0,26128,112254
+"windows from 2017 on (A) against windows before 2017 (B), gauges with both",12 h,70,27.23,28.19,-0.96,-2.86,0.62,4.714,4.635,-1.72,-4.33,1.8,37.0,26128,112254
+"windows from 2017 on (A) against windows before 2017 (B), gauges with both",24 h,70,35.5,36.86,-1.36,-2.5,-0.26,5.305,5.182,-2.38,-4.88,0.18,36.0,26128,112254
+"windows from 2017 on (A) against windows before 2017 (B), gauges with both",48 h,70,41.02,41.93,-0.91,-1.79,0.2,6.217,6.101,-1.9,-4.71,0.77,35.0,26128,112254
+"windows from 2017 on (A) against windows before 2017 (B), gauges with both",all leads,70,37.25,38.73,-1.48,-2.79,-0.28,5.355,5.251,-1.98,-4.89,0.69,38.0,26128,112254
+"windows from 2017 on (A) against windows before 2017 (B), gauges with both","storm windows, 8 h",47,33.37,36.73,-3.36,-22.27,17.42,9.59,9.693,1.06,-35.81,28.88,28.0,20727,84829
+"windows from 2017 on (A) against windows before 2017 (B), gauges with both","storm windows, 24 h",47,59.74,51.54,8.21,-1.28,18.16,8.687,10.935,20.56,1.64,37.83,31.0,20727,84829

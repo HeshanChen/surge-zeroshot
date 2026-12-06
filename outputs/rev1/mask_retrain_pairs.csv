@@ -1,0 +1,17 @@
+evaluation,lead,skill_A,skill_B,difference_points,lo,hi,gauges_A_lower_rmse,gauges
+"M1 minus A1, manuscript mask at test",8 h,29.801,30.583,-0.781,-1.589,-0.139,26,84
+"M1 minus A1, manuscript mask at test",24 h,34.154,34.215,-0.061,-1.379,1.058,40,84
+"M1 minus A1, manuscript mask at test",48 h,38.856,39.012,-0.156,-1.225,0.889,36,84
+"M1 minus A1, manuscript mask at test",all leads,36.866,36.912,-0.046,-1.069,1.029,38,84
+"M1 minus A1, confirmed mask at test",8 h,30.489,30.596,-0.108,-1.202,1.369,33,84
+"M1 minus A1, confirmed mask at test",24 h,34.175,34.109,0.066,-0.937,1.15,40,84
+"M1 minus A1, confirmed mask at test",48 h,39.206,39.259,-0.053,-1.12,0.966,42,84
+"M1 minus A1, confirmed mask at test",all leads,37.043,36.897,0.146,-0.823,1.339,39,84
+"for scale: A2 minus A1 (two seeds, same mask)",8 h,30.71,30.583,0.127,-0.458,0.881,35,84
+"for scale: A2 minus A1 (two seeds, same mask)",24 h,34.676,34.215,0.461,-0.606,1.538,39,84
+"for scale: A2 minus A1 (two seeds, same mask)",48 h,39.387,39.012,0.375,-0.749,1.482,42,84
+"for scale: A2 minus A1 (two seeds, same mask)",all leads,37.491,36.912,0.579,-0.096,1.395,42,84
+"for scale: A3 minus A1 (two seeds, same mask)",8 h,30.19,30.583,-0.393,-1.336,0.601,27,84
+"for scale: A3 minus A1 (two seeds, same mask)",24 h,33.596,34.215,-0.619,-1.429,0.301,31,84
+"for scale: A3 minus A1 (two seeds, same mask)",48 h,38.519,39.012,-0.493,-1.336,0.745,32,84
+"for scale: A3 minus A1 (two seeds, same mask)",all leads,36.331,36.912,-0.581,-1.252,0.291,24,84

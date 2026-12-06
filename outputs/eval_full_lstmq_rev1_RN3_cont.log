@@ -1,0 +1,70 @@
+  ...20/84 stations
+  ...40/84 stations
+  ...60/84 stations
+  ...80/84 stations
+
+==================== eval_full [lstmq_rev1_RN3_cont]  n=84 gauges ====================
+[W] Window continuity: 239757 windows; 170955 fully continuous (71.3%); target span broken in 21609 (9.0%); 8-h lead not 8 real hours in 5284 (2.2%). Evaluated on continuous windows only.
+
+[A] Full-distribution per-lead (mean across gauges):
+  lead      mdlRMSE  skill%   NNSE  mdlMAE
+  L=4         4.11     22%  0.807    3.03
+  L=6         4.66     24%  0.773    3.43
+  L=8         4.99     23%  0.755    3.69
+  L=10        5.19     20%  0.745    3.83
+  L=12        5.36     17%  0.737    3.94
+  L=24        6.12     23%  0.690    4.58
+  L=36        6.91     28%  0.638    5.22
+  L=48        7.26     29%  0.616    5.50
+  pooled       6.23     27%  0.679
+  >> Ebel @L=8h (m): RMSE 0.050  MAE 0.037  NNSE 0.755
+
+[B] Extreme — window-level (48h window contains surge>=thr):
+  thr      #win  mdlRMSE  perRMSE  skill
+  p99     11769    13.53    19.59    31%
+  p99.5    6578    15.01    21.57    30%
+  p99.9    1585    18.74    27.09    31%
+    timestep-level (high-water hours, surge>=thr):
+  p99     68565    19.20    29.41    35%
+  p99.5   33569    22.63    33.98    33%
+  p99.9    6628    31.52    45.24    30%
+
+[B] Peak amplitude (true peak hour of p99.9 windows, n=1585): true 48.9cm
+  model  : bias -24.10  under 97%  MAE 24.28  capture 0.51
+  persist: bias -37.41  MAE 37.48  capture 0.24
+
+[B] Lead-time skill on p99.9 windows:
+  L= 4h: mdl 14.88  pers 19.66  skill +24%
+  L= 6h: mdl 16.90  pers 23.14  skill +27%
+  L= 8h: mdl 16.11  pers 22.59  skill +29%
+  L=10h: mdl 16.59  pers 21.75  skill +24%
+  L=12h: mdl 17.47  pers 21.36  skill +18%
+  L=24h: mdl 17.63  pers 24.96  skill +29%
+  L=36h: mdl 19.87  pers 29.65  skill +33%
+  L=48h: mdl 18.48  pers 29.06  skill +36%
+
+[C] Peak-capture by peak-lead-position (n per bucket):
+  peak at  1-6 h: n= 233  model capture 0.71  persist 0.65
+  peak at  7-12h: n= 175  model capture 0.51  persist 0.33
+  peak at 13-24h: n= 383  model capture 0.49  persist 0.20
+  peak at 25-48h: n= 794  model capture 0.46  persist 0.12
+
+[D] Quantile section (v5). Pre-registered gates: tail-cov>=0.90, q99 peak capture>=0.6, sharpness ratio>=2, point non-inferior to v1.
+  coverage overall : q90 0.883 (nominal .90) | q99 0.982 (nominal .99)
+  TAIL coverage (hours y>=p99): q99 0.746   (tail collapse if << .90)
+  sharpness (q99-point): storm 16.09 cm | calm 11.47 cm | ratio 1.40  (constant envelope if ~1)
+  crossing rate (q90>q99): 0.0000
+  q99 peak-hour envelope capture (p99.9 windows, n=1585): 0.86   (point 0.51, persist 0.24)
+    peak at  1-6 h: q99 capture 0.99  (point 0.71)
+    peak at  7-12h: q99 capture 0.85  (point 0.51)
+    peak at 13-24h: q99 capture 0.84  (point 0.49)
+    peak at 25-48h: q99 capture 0.84  (point 0.46)
+  EVENT-LEVEL peak coverage: q99 at the true peak hour >= true peak in 38.1% of p99.9 windows (n=1585); q99 within 10% below the peak or above: 52.4%
+    peak at  1-6 h: covered 60.5%  (n=233)
+    peak at  7-12h: covered 36.0%  (n=175)
+    peak at 13-24h: covered 35.0%  (n=383)
+    peak at 25-48h: covered 33.5%  (n=794)
+  hourly q90 / q99 coverage by lead: L1: 0.896/0.987 | L4: 0.896/0.987 | L8: 0.894/0.985 | L12: 0.895/0.985 | L24: 0.890/0.984 | L48: 0.878/0.981
+
+wrote outputs/eval_full_lstmq_rev1_RN3_cont.csv
+done

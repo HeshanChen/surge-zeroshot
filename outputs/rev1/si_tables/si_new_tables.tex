@@ -1,0 +1,242 @@
+% Written by scripts/experiments/rev1/make_si_tables.py from the CSV files of outputs/. Every number is traced in ledger_si_tables.csv beside this file. Change the script, not this file.
+\begin{table}[htbp]\centering
+\caption{Error of the model and of five reference forecasts at the 84 test gauges, on the 170{,}955 forecast windows of the main evaluation. a, RMSE in cm as the mean of the gauges, at five lead times and over all leads, and the normalized Nash-Sutcliffe efficiency (NNSE) of persistence and of the model. Climatology is the mean of the gauge record; damped persistence moves the last observation towards that mean with one coefficient per lead time fitted on the training gauges; the inverse barometer plus wind regression is fitted on the record of each test gauge and does not use the last observation; a further regression starts from the last observation and is fitted on the 208 h before each forecast, with a configuration chosen on the validation gauges. b, Percentage by which the RMSE of the model is lower than that of each reference forecast, and the number of gauges where the model has the lower RMSE. Intervals are 95\% intervals from a bootstrap over 11 ocean regions with 4{,}000 resamples.}\label{sitab:abs}
+\footnotesize\setlength{\tabcolsep}{3pt}\vspace{0.5em}
+\parbox{\textwidth}{\raggedright\textbf{a}\quad Mean RMSE of the 84 test gauges and NNSE}\\[0.3em]
+\begin{tabular}{lcccccccc}\toprule
+ & \multicolumn{6}{c}{RMSE (cm)} & \multicolumn{2}{c}{NNSE}\\\cmidrule(lr){2-7}\cmidrule(lr){8-9}
+Lead time & persistence & climatology & \begin{tabular}[b]{@{}c@{}}damped\\persistence\end{tabular} & \begin{tabular}[b]{@{}c@{}}inverse\\barometer plus\\wind regression\end{tabular} & \begin{tabular}[b]{@{}c@{}}regression on\\the 208 h before\\each forecast\end{tabular} & model & persistence & model\\\midrule
+4 h & 5.3 & 8.6 & 5.1 & 6.8 & 4.9 & 3.9 & 0.725 & 0.820\\
+8 h & 6.4 & 8.6 & 6.1 & 6.8 & 5.5 & 4.5 & 0.651 & 0.782\\
+12 h & 6.4 & 8.7 & 6.0 & 6.9 & 5.2 & 4.7 & 0.658 & 0.771\\
+24 h & 8.0 & 8.7 & 7.1 & 6.8 & 5.7 & 5.2 & 0.562 & 0.728\\
+48 h & 10.3 & 8.8 & 8.4 & 6.9 & 6.9 & 6.2 & 0.433 & 0.656\\
+all leads & 8.5 & 8.7 & 7.4 & 6.9 & 6.2 & 5.4 &  & \\
+\bottomrule\end{tabular}\\[1.0em]
+\parbox{\textwidth}{\raggedright\textbf{b}\quad RMSE of the model relative to each reference forecast}\\[0.3em]
+\begin{tabular}{llccc}\toprule
+Reference forecast & Lead time & \begin{tabular}[b]{@{}c@{}}RMSE of the model\\lower by (\%)\end{tabular} & 95\% interval & \begin{tabular}[b]{@{}c@{}}Gauges with lower\\model RMSE (of 84)\end{tabular}\\\midrule
+persistence & 8 h & 30.3 & (26.2 to 34.4) & 81\\
+ & 24 h & 34.4 & (28.1 to 39.5) & 77\\
+ & 48 h & 39.5 & (34.5 to 43.5) & 79\\
+ & all leads & 37.3 & (33.5 to 40.8) & 81\\
+\addlinespace
+climatology & 8 h & 48.1 & (42.1 to 53.0) & 82\\
+ & 24 h & 39.9 & (34.4 to 44.4) & 82\\
+ & 48 h & 29.4 & (22.8 to 34.2) & 75\\
+ & all leads & 38.7 & (32.9 to 42.9) & 81\\
+\addlinespace
+damped persistence, coefficients & 8 h & 26.3 & (22.3 to 29.9) & 82\\
+fitted on the training gauges & 24 h & 26.7 & (20.1 to 32.0) & 69\\
+ & 48 h & 26.0 & (19.4 to 30.8) & 67\\
+ & all leads & 27.2 & (22.3 to 31.2) & 78\\
+\addlinespace
+inverse barometer plus wind regression & 8 h & 34.2 & (27.3 to 40.7) & 82\\
+fitted at each gauge, without the last & 24 h & 23.6 & (18.5 to 29.1) & 80\\
+observation & 48 h & 9.8 & (4.8 to 14.1) & 66\\
+ & all leads & 22.1 & (16.9 to 26.8) & 79\\
+\addlinespace
+regression on the 208 h before & 8 h & 18.4 & (15.2 to 21.8) & 82\\
+each forecast & 24 h & 8.4 & (2.2 to 13.0) & 60\\
+ & 48 h & 9.8 & (3.7 to 14.4) & 62\\
+ & all leads & 13.4 & (9.8 to 16.2) & 77\\
+\bottomrule\end{tabular}
+\end{table}
+
+\begin{table}[htbp]\centering
+\caption{Checks of the main evaluation at the test gauges. Entries are skill relative to persistence in percent, from the mean RMSE of the gauges, at five lead times, over all leads, and at 8 h in storm windows, which are the forecast windows whose observed maximum reaches the gauge's 99.9th percentile. An entry of the form x to y gives the lowest and the highest value of the training runs of that row. The constants of a gauge are the standard deviation of its surge and the mean and standard deviation of its weather input; they come from the whole record in the first and last block, from the years outside 2012 to 2014 in the second block, and from the other half of the record in the third block, where each record is cut at its midpoint. The interval of the difference is a 95\% interval from a bootstrap over 11 ocean regions with 4{,}000 resamples.}\label{sitab:checks}
+\footnotesize\setlength{\tabcolsep}{4pt}\vspace{0.5em}
+\providecommand{\arraybackslash}{\let\\\tabularnewline}
+\begin{tabular}{p{0.28\textwidth}ccccccc}\toprule
+ & 4 h & 8 h & 12 h & 24 h & 48 h & all leads & \begin{tabular}[b]{@{}c@{}}storm windows\\at 8 h\end{tabular}\\\midrule
+\multicolumn{8}{l}{\textit{All years scored (84 gauges, 170{,}955 forecast windows, 1{,}585 storm windows)}}\\
+\raggedright\arraybackslash Full model & 26.5 & 30.3 & 27.1 & 34.4 & 39.5 & 37.3 & 35.8\\
+\raggedright\arraybackslash Three further training runs, random seeds 1 to 3 & \begin{tabular}[t]{@{}c@{}}26.7 to\\27.5\end{tabular} & \begin{tabular}[t]{@{}c@{}}30.2 to\\30.7\end{tabular} & \begin{tabular}[t]{@{}c@{}}26.3 to\\27.5\end{tabular} & \begin{tabular}[t]{@{}c@{}}33.6 to\\34.7\end{tabular} & \begin{tabular}[t]{@{}c@{}}38.5 to\\39.4\end{tabular} & \begin{tabular}[t]{@{}c@{}}36.3 to\\37.5\end{tabular} & \begin{tabular}[t]{@{}c@{}}34.9 to\\38.3\end{tabular}\\
+\raggedright\arraybackslash All four runs & \begin{tabular}[t]{@{}c@{}}26.5 to\\27.5\end{tabular} & \begin{tabular}[t]{@{}c@{}}30.2 to\\30.7\end{tabular} & \begin{tabular}[t]{@{}c@{}}26.3 to\\27.5\end{tabular} & \begin{tabular}[t]{@{}c@{}}33.6 to\\34.7\end{tabular} & \begin{tabular}[t]{@{}c@{}}38.5 to\\39.5\end{tabular} & \begin{tabular}[t]{@{}c@{}}36.3 to\\37.5\end{tabular} & \begin{tabular}[t]{@{}c@{}}34.9 to\\38.3\end{tabular}\\
+\raggedright\arraybackslash One run trained without the years 2012 to 2014 & 26.5 & 29.9 & 26.3 & 34.1 & 39.0 & 36.7 & 35.3\\
+\addlinespace
+\multicolumn{8}{l}{\textit{Only 2012 to 2014 scored (79 gauges, 24{,}269 forecast windows, 217 storm windows)}}\\
+\raggedright\arraybackslash Four runs trained on those years & \begin{tabular}[t]{@{}c@{}}22.5 to\\23.0\end{tabular} & \begin{tabular}[t]{@{}c@{}}27.2 to\\27.7\end{tabular} & \begin{tabular}[t]{@{}c@{}}25.8 to\\26.6\end{tabular} & \begin{tabular}[t]{@{}c@{}}34.0 to\\35.5\end{tabular} & \begin{tabular}[t]{@{}c@{}}39.6 to\\41.1\end{tabular} & \begin{tabular}[t]{@{}c@{}}35.6 to\\36.7\end{tabular} & \begin{tabular}[t]{@{}c@{}}31.7 to\\34.8\end{tabular}\\
+\raggedright\arraybackslash Run trained without 2012 to 2014 & 22.3 & 27.5 & 26.4 & 34.6 & 39.9 & 36.0 & 32.5\\
+\addlinespace
+\multicolumn{8}{l}{\textit{Constants from the other half of each record (84 gauges, 170{,}656 forecast windows, 1{,}582 storm windows)}}\\
+\raggedright\arraybackslash Full model & 25.9 & 29.9 & 26.2 & 33.9 & 39.1 & 36.5 & 35.2\\
+\raggedright\arraybackslash Difference from the full model in the first block (points) & $-0.58$ & $-0.39$ & $-0.83$ & $-0.46$ & $-0.48$ & $-0.73$ & $-0.55$\\
+\raggedright\arraybackslash 95\% interval of the difference & \begin{tabular}[t]{@{}c@{}}($-1.34$ to\\$-0.21$)\end{tabular} & \begin{tabular}[t]{@{}c@{}}($-0.67$ to\\$-0.19$)\end{tabular} & \begin{tabular}[t]{@{}c@{}}($-2.22$ to\\$-0.23$)\end{tabular} & \begin{tabular}[t]{@{}c@{}}($-0.70$ to\\$-0.27$)\end{tabular} & \begin{tabular}[t]{@{}c@{}}($-0.71$ to\\$-0.33$)\end{tabular} & \begin{tabular}[t]{@{}c@{}}($-1.62$ to\\$-0.34$)\end{tabular} & \begin{tabular}[t]{@{}c@{}}($-1.51$ to\\0.58)\end{tabular}\\
+\addlinespace
+\multicolumn{8}{l}{\textit{Seismic mask restricted to catalogue-confirmed tsunamis in training, all years scored}}\\
+\raggedright\arraybackslash One training run & 26.8 & 29.8 & 26.4 & 34.2 & 38.9 & 36.9 & 35.2\\
+\bottomrule\end{tabular}
+\end{table}
+
+\begin{table}[htbp]\centering
+\caption{The model driven by forecast forcing, the control member of the GEFSv12 reforecast at every 00~UTC cycle of 2012 and 2017, compared with the same model with reanalysis forcing and with persistence on the same windows, at the test gauges with continuous records. Skill is relative to persistence, in percent, from the mean RMSE of the gauges. Storm windows are the windows whose observed maximum reaches the gauge's 99.9th percentile, and their RMSE is over all leads; peak capture is the point forecast at the hour of the observed peak as a share of the peak height, and peak covered is the share of storm windows whose true peak lies under the 99th-percentile envelope. Where a cell holds two or three values, they follow the order given in the row label. For the last column the forecast wind and pressure were first rescaled to the reanalysis with a linear fit at each gauge, with the coefficients for each year fitted on the other year.}\label{sitab:season}
+\footnotesize\setlength{\tabcolsep}{4pt}\vspace{0.5em}
+\providecommand{\arraybackslash}{\let\\\tabularnewline}
+\begin{tabular}{p{0.34\textwidth}cccc}\toprule
+ & 2012 & 2017 & both years & \begin{tabular}[b]{@{}c@{}}both years, forecast\\forcing rescaled\\to the reanalysis\end{tabular}\\\midrule
+\raggedright\arraybackslash Gauges with continuous records & 78 & 70 & 79 & 79\\
+\raggedright\arraybackslash Forecast windows & 18{,}432 & 16{,}796 & 35{,}228 & 35{,}228\\
+\raggedright\arraybackslash Storm windows & 141 & 142 & 283 & 283\\
+\raggedright\arraybackslash Skill (\%) over all leads, reanalysis / forecast forcing & 37.5 / 30.5 & 37.8 / 30.2 & 37.3 / 30.1 & 36.0\\
+\raggedright\arraybackslash Skill (\%) at 8 h & 29.4 / 24.5 & 27.9 / 24.9 & 28.2 / 24.2 & 27.9\\
+\raggedright\arraybackslash Skill (\%) at 48 h & 41.6 / 32.7 & 42.2 / 33.6 & 41.4 / 32.9 & 38.9\\
+\raggedright\arraybackslash Gauges outperforming persistence, forecast forcing (reanalysis forcing) & 71/78 (73/78) & 64/70 (66/70) & 72/79 (74/79) & 74/79\\
+\raggedright\arraybackslash RMSE (cm) in storm windows, reanalysis / forecast forcing / persistence & 12.1 / 14.3 / 24.8 & 14.5 / 16.4 / 24.7 & 13.4 / 15.4 / 24.7 & 13.4\\
+\raggedright\arraybackslash Peak capture (\%), reanalysis / forecast forcing (persistence) & 66 / 69 (27) & 65 / 69 (27) & 65 / 69 (27) & 61\\
+\raggedright\arraybackslash Peak covered (\%), reanalysis / forecast forcing & 46 / 49 & 49 / 44 & 47 / 46 & 37\\
+\bottomrule\end{tabular}
+\end{table}
+
+\begin{table}[htbp]\centering
+\caption{RMSE of the model and of operational surge forecasts on the same 00~UTC forecast cycles, in cm, as the mean of the gauges. The operational models are ESTOFS of the US National Oceanic and Atmospheric Administration and the surge model of the UK Met Office (Met Office model). The model reads 208 h of observed surge and reanalysis weather up to issue time and then the operational GEFS forecast of the same cycle, as archived or rescaled to the reanalysis with a linear fit at each gauge; in the row with reanalysis forcing the reanalysis replaces the forecast weather. Each operational forecast is given as archived and shifted by its mean error over the six hours before issue time.}\label{sitab:oper}
+\footnotesize\setlength{\tabcolsep}{4pt}\vspace{0.5em}
+\providecommand{\arraybackslash}{\let\\\tabularnewline}
+\begin{tabular}{p{0.62\textwidth}cccc}\toprule
+ & \multicolumn{4}{c}{RMSE (cm)}\\\cmidrule(lr){2-5}
+ & 8 h & 24 h & 48 h & all leads\\\midrule
+\multicolumn{5}{l}{\textit{Ten US gauges, 00~UTC forecasts of 2021 and 2022 (6{,}239 forecasts)}}\\
+\raggedright\arraybackslash Persistence & 9.28 & 10.58 & 13.76 & 11.60\\
+\raggedright\arraybackslash Model, GEFS forecast as archived & 6.65 & 7.83 & 9.41 & 8.03\\
+\raggedright\arraybackslash Model, GEFS forecast rescaled to the reanalysis & 6.36 & 6.91 & 8.34 & 7.25\\
+\raggedright\arraybackslash Model, reanalysis forcing & 6.41 & 6.94 & 8.24 & 7.27\\
+\raggedright\arraybackslash ESTOFS as archived & 20.95 & 20.63 & 21.23 & 21.04\\
+\raggedright\arraybackslash ESTOFS shifted by its mean error over the six hours before issue time & 9.37 & 10.11 & 10.65 & 10.74\\
+\addlinespace
+\multicolumn{5}{l}{\textit{Four gauges on the north-west European shelf, 00~UTC forecasts of 2022 (853 forecasts)}}\\
+\raggedright\arraybackslash Persistence & 13.10 & 16.45 & 19.81 & 16.56\\
+\raggedright\arraybackslash Model, GEFS forecast as archived & 10.24 & 12.99 & 14.54 & 12.94\\
+\raggedright\arraybackslash Model, GEFS forecast rescaled to the reanalysis & 9.01 & 10.36 & 11.21 & 10.07\\
+\raggedright\arraybackslash Model, reanalysis forcing & 8.99 & 10.57 & 11.47 & 10.12\\
+\raggedright\arraybackslash Met Office model as archived & 12.43 & 12.70 & 13.09 & 13.12\\
+\raggedright\arraybackslash Met Office model shifted by its mean error over the six hours before issue time & 7.49 & 7.94 & 8.91 & 8.94\\
+\bottomrule\end{tabular}
+\end{table}
+
+\begin{table}[htbp]\centering
+\caption{Skill of models trained on 298 gauges of different composition. Entries are skill relative to persistence in percent, from the mean RMSE of the test gauges of a group, and give the lowest and the highest value of the training runs of a row. a, Five training sets drawn from many countries and five runs with the gauges of the United States and Japan. b, Three training sets without any gauge on a continental shelf wider than 100 km, and three sets with the same number of gauges from each of the same countries and any shelf width.}\label{sitab:comp}
+\footnotesize\setlength{\tabcolsep}{4pt}\vspace{0.5em}
+\parbox{\textwidth}{\raggedright\textbf{a}\quad Number of countries}\\[0.3em]
+\providecommand{\arraybackslash}{\let\\\tabularnewline}
+\begin{tabular}{p{0.40\textwidth}cccc}\toprule
+ & 8 h & 24 h & 48 h & all leads\\\midrule
+\multicolumn{5}{l}{\textit{All 84 test gauges}}\\
+\raggedright\arraybackslash 49 to 51 countries (five draws) & 23.2 to 26.3 & 25.5 to 30.0 & 31.7 to 35.1 & 29.3 to 32.8\\
+\raggedright\arraybackslash United States and Japan (five runs) & $-8.1$ to 0.3 & $-6.9$ to 5.9 & 1.1 to 15.4 & 0.0 to 9.4\\
+\addlinespace
+\multicolumn{5}{l}{\textit{The 18 European test gauges}}\\
+\raggedright\arraybackslash 49 to 51 countries (five draws) & 21.4 to 24.6 & 30.0 to 35.2 & 36.0 to 40.5 & 31.4 to 36.0\\
+\raggedright\arraybackslash United States and Japan (five runs) & $-31.6$ to $-4.9$ & $-19.6$ to 1.5 & $-8.6$ to 9.6 & $-15.3$ to 4.1\\
+\bottomrule\end{tabular}\\[1.0em]
+\parbox{\textwidth}{\raggedright\textbf{b}\quad Width of the continental shelf}\\[0.3em]
+\begin{tabular}{p{0.52\textwidth}ccc}\toprule
+ & 8 h & 24 h & all leads\\\midrule
+\multicolumn{4}{l}{\textit{The 21 test gauges on a shelf of 100 km or more}}\\
+\raggedright\arraybackslash 42 to 43 countries, no gauge on a shelf wider than 100 km (three runs) & 15.5 to 16.9 & 11.2 to 14.7 & 15.3 to 18.3\\
+\raggedright\arraybackslash same countries, any shelf width (three runs) & 19.5 to 22.5 & 21.0 to 27.0 & 24.1 to 29.2\\
+\addlinespace
+\multicolumn{4}{l}{\textit{The other 63 test gauges}}\\
+\raggedright\arraybackslash 42 to 43 countries, no gauge on a shelf wider than 100 km (three runs) & 26.7 to 28.9 & 30.5 to 32.1 & 33.9 to 34.7\\
+\raggedright\arraybackslash same countries, any shelf width (three runs) & 25.7 to 28.8 & 27.3 to 31.2 & 31.3 to 34.4\\
+\bottomrule\end{tabular}
+\end{table}
+
+\begin{table}[htbp]\centering
+\caption{Warning scores of the full model at the 84 test gauges. a, Probability of detection (POD), false alarm ratio (FAR) and critical success index (CSI), where an event is an hour with observed surge at or above the threshold, a warning is a forecast at or above the threshold at the same hour, and hits, misses and false alarms are summed over the gauges. b, Pinball loss of the two percentile forecasts, from the mean loss of the gauges. c, Storm windows are the forecast windows whose observed maximum reaches the gauge's 99.9th percentile. d, The forecast probability is below 1\% where the threshold lies above the 99th percentile forecast, 1 to 10\% where it lies between the two percentile forecasts, and 10\% or more where it lies at or below the 90th percentile forecast.}\label{sitab:warn}
+\footnotesize\setlength{\tabcolsep}{4pt}\vspace{0.5em}
+\parbox{\textwidth}{\raggedright\textbf{a}\quad Detection of hours at or above a threshold}\\[0.3em]
+\begin{tabular}{llccccccccc}\toprule
+ & & \multicolumn{3}{c}{8 h} & \multicolumn{3}{c}{24 h} & \multicolumn{3}{c}{48 h}\\\cmidrule(lr){3-5}\cmidrule(lr){6-8}\cmidrule(lr){9-11}
+Threshold & Trigger of the warning & POD & FAR & CSI & POD & FAR & CSI & POD & FAR & CSI\\\midrule
+99th percentile of surge at the gauge & point forecast & 0.45 & 0.49 & 0.31 & 0.40 & 0.51 & 0.28 & 0.35 & 0.55 & 0.24\\
+ & 90th percentile forecast & 0.71 & 0.73 & 0.25 & 0.66 & 0.76 & 0.21 & 0.62 & 0.79 & 0.18\\
+\addlinespace
+99.9th percentile of surge at the gauge & point forecast & 0.31 & 0.59 & 0.21 & 0.26 & 0.63 & 0.18 & 0.22 & 0.63 & 0.16\\
+ & 90th percentile forecast & 0.48 & 0.79 & 0.17 & 0.47 & 0.79 & 0.17 & 0.41 & 0.83 & 0.14\\
+\bottomrule\end{tabular}\\[1.0em]
+\parbox{\textwidth}{\raggedright\textbf{b}\quad Pinball loss lower than that of the climatological quantile of each gauge (\%)}\\[0.3em]
+\begin{tabular}{lccc}\toprule
+ & 8 h & 24 h & 48 h\\\midrule
+90th percentile forecast & 53.3 & 44.9 & 34.6\\
+99th percentile forecast & 55.4 & 47.5 & 37.0\\
+\bottomrule\end{tabular}\\[1.0em]
+\parbox{\textwidth}{\raggedright\textbf{c}\quad Peak of the forecast in the 1{,}585 storm windows}\\[0.3em]
+\begin{tabular}{lc}\toprule
+ & \%\\\midrule
+Windows with the forecast peak within 6 h of the observed peak & 65.9\\
+Forecast at the hour of the observed peak, as a share of the peak height & 58.6\\
+Maximum of the forecast, as a share of the observed maximum & 66.6\\
+Peak covered: windows whose true peak lies under the 99th-percentile envelope & 41.3\\
+\bottomrule\end{tabular}\\[1.0em]
+\parbox{\textwidth}{\raggedright\textbf{d}\quad Observed frequency of hours at or above the threshold, by forecast probability (\%)}\\[0.3em]
+\begin{tabular}{llccc}\toprule
+Threshold & Forecast probability & 8 h & 24 h & 48 h\\\midrule
+99th percentile of surge at the gauge & below 1\% & 0.08 & 0.10 & 0.15\\
+ & 1 to 10\% & 3.1 & 2.9 & 2.1\\
+ & 10\% or more & 27.4 & 24.1 & 20.6\\
+\addlinespace
+99.9th percentile of surge at the gauge & below 1\% & 0.02 & 0.02 & 0.02\\
+ & 1 to 10\% & 4.0 & 2.9 & 2.6\\
+ & 10\% or more & 21.1 & 20.8 & 17.3\\
+\bottomrule\end{tabular}
+\end{table}
+
+\begin{table}[htbp]\centering
+\caption{Checks of the weather input of the full model. Skill is relative to persistence, in percent, from the mean RMSE of the gauges; differences of skill are in percentage points, and a statement that the RMSE is lower gives the change in percent of the RMSE of the comparison. Values in parentheses are 95\% intervals from a bootstrap over 11 ocean regions. Storm windows are the forecast windows whose observed maximum reaches the gauge's 99.9th percentile; peak capture is the point forecast at the hour of the observed peak as a share of the peak height, and in the row on tropical cyclones skill is computed over all windows of a group together. The reanalysis changes its wind over land in 2017, which the first three rows examine.}\label{sitab:forcing}
+\footnotesize\setlength{\tabcolsep}{4pt}\vspace{0.5em}
+\providecommand{\arraybackslash}{\let\\\tabularnewline}
+\begin{tabular}{p{0.22\textwidth}p{0.16\textwidth}p{0.54\textwidth}}\toprule
+Check & Sample & Result\\\midrule
+\raggedright\arraybackslash Mean wind speed of the reanalysis at the gauge, 2017 to 2021 relative to 2012 to 2016 & \raggedright\arraybackslash 35 test gauges & \raggedright\arraybackslash Median ratio 1.09; outside 0.9 to 1.1 at 21 gauges. Between the two preceding five-year periods, 2012 to 2016 relative to 2007 to 2011: median ratio 1.00, outside 0.9 to 1.1 at 0 gauges.\\
+\addlinespace[3pt]
+\raggedright\arraybackslash Forecasts issued from 2017 on, compared with forecasts issued before 2017 & \raggedright\arraybackslash 70 gauges with forecasts in both periods; 26{,}128 and 112{,}254 forecasts & \raggedright\arraybackslash Skill at 8 h 28.0 against 30.8, difference $-2.77$ ($-5.63$ to $-0.68$); at 24 h 35.5 against 36.9, $-1.36$ ($-2.50$ to $-0.26$); over all leads 37.3 against 38.7, $-1.48$ ($-2.79$ to $-0.28$).\\
+\addlinespace[3pt]
+\raggedright\arraybackslash Weather input from 2017 on standardized with its own mean and standard deviation & \raggedright\arraybackslash the same 70 gauges; 26{,}128 forecasts from 2017 on & \raggedright\arraybackslash Skill at 8 h 28.7 against 28.0 with the mean and standard deviation of the whole record; at 24 h 36.2 against 35.5; over all leads 37.9 against 37.3.\\
+\addlinespace[3pt]
+\raggedright\arraybackslash Weather input from the nearest ocean grid cell in place of the default cell & \raggedright\arraybackslash 64 gauges with the same forecasts in both evaluations, 148{,}068 forecasts; the ocean cell is another cell at 55 of them & \raggedright\arraybackslash Skill at 8 h 30.6 against 30.4, difference 0.19 ($-0.04$ to 0.40); at 24 h 32.7 against 32.6, 0.09 ($-0.19$ to 0.29); over all leads 35.5 against 35.5, 0.05 ($-0.15$ to 0.18). Among all 84 test gauges the ocean cell differs from the default cell at 75, where its wind speed is 1.29 times that of the default cell at the median.\\
+\addlinespace[3pt]
+\raggedright\arraybackslash Full model run with the precipitation input set to its mean at the gauge, before and after issue time & \raggedright\arraybackslash 84 gauges, 170{,}955 forecasts, 1{,}585 storm windows & \raggedright\arraybackslash Skill at 8 h 30.1 against 30.3, difference $-0.19$ ($-0.27$ to $-0.08$); at 24 h 34.2 against 34.4, $-0.19$ ($-0.40$ to 0.02); over all leads 37.1 against 37.3, $-0.19$ ($-0.36$ to $-0.05$). Storm windows: peak capture 56.1\% against 58.6\%, difference $-2.5$ ($-3.7$ to $-1.3$); 99th percentile forecast at or above the peak in 36.9\% against 41.3\% of windows, difference $-4.4$ ($-6.4$ to $-2.3$).\\
+\addlinespace[3pt]
+\raggedright\arraybackslash One run trained and scored without the precipitation input & \raggedright\arraybackslash 84 gauges, 170{,}955 forecasts, 1{,}585 storm windows & \raggedright\arraybackslash Skill at 8 h 30.8, four runs with precipitation 30.2 to 30.7, difference from the run with the same seed 0.22 ($-0.25$ to 0.73); at 24 h 35.7, 33.6 to 34.7 and 1.49 (0.34 to 2.92); over all leads 37.7, 36.3 to 37.5 and 0.80 ($-0.20$ to 1.91). Storm windows, against the run with the same seed: peak capture 58.7\% against 59.0\%, difference $-0.3$ ($-1.4$ to 1.2); 99th percentile forecast at or above the peak in 43.0\% against 44.5\% of windows, difference $-1.5$ ($-4.4$ to 0.7).\\
+\addlinespace[3pt]
+\raggedright\arraybackslash Storm windows with a tropical or subtropical cyclone track within 500 km of the gauge and 24 h of the peak, compared with storm windows without a cyclone track within 500 km & \raggedright\arraybackslash 173 and 1{,}405 of the 1{,}585 storm windows, at 24 and 76 gauges; 7 windows with a track that is not tropical are in neither group & \raggedright\arraybackslash Skill at 8 h 15.2 ($-40.8$ to 37.5) against 41.1 (36.2 to 45.4), difference $-25.9$ ($-81.2$ to $-4.5$); at 24 h 45.4 (23.7 to 56.7) against 47.4 (35.9 to 53.4), $-2.0$ ($-22.9$ to 13.0); over all leads 36.2 (13.5 to 49.1) against 46.8 (38.9 to 53.1), $-10.6$ ($-33.4$ to 1.9). Peak capture 66.1\% (55.0 to 69.1) against 57.8\% (49.0 to 64.4); 99th percentile forecast at or above the peak in 52.6\% (34.7 to 55.8) against 39.8\% (29.2 to 51.5) of windows.\\
+\addlinespace[3pt]
+\raggedright\arraybackslash Forecast forcing not joined to the reanalysis value at issue time & \raggedright\arraybackslash 79 gauges, 35{,}228 forecasts at 00~UTC in 2012 and 2017 & \raggedright\arraybackslash Forcing as archived: skill over all leads 30.2 against 30.1 with the join; RMSE lower by 0.14\% ($-0.07$ to 0.32). Forcing rescaled to the reanalysis: skill over all leads 36.1 against 36.0 with the join; RMSE lower by 0.05\% ($-0.07$ to 0.18).\\
+\addlinespace[3pt]
+\raggedright\arraybackslash No reanalysis in the last 120 h before issue time; those hours are filled with the forecasts of the five previous days & \raggedright\arraybackslash 79 gauges, 34{,}845 forecasts that have the forecasts of the five previous days & \raggedright\arraybackslash Forcing as archived: skill over all leads 30.6 against 30.0 with reanalysis up to issue time; RMSE lower by 0.86\% (0.04 to 1.59). Forcing rescaled to the reanalysis: skill over all leads 36.3 against 36.0 with reanalysis up to issue time; RMSE lower by 0.48\% (0.13 to 0.85).\\
+\addlinespace[3pt]
+\raggedright\arraybackslash Mean of the forecasts driven by the five members of the reforecast, compared with the control member & \raggedright\arraybackslash 70 gauges, 16{,}796 forecasts at 00~UTC in 2017 & \raggedright\arraybackslash Forcing as archived: skill over all leads 30.5 against 30.2 for the control member; RMSE lower by 0.47\% (0.17 to 0.67), and lower at 45 of 70 gauges. Forcing rescaled to the reanalysis: skill over all leads 37.4 against 37.3 for the control member; RMSE lower by 0.12\% ($-0.13$ to 0.34), and lower at 37 of 70 gauges.\\
+\bottomrule\end{tabular}
+\end{table}
+
+\begin{table}[htbp]\centering
+\caption{Separation between training and test data. Skill is relative to persistence in percent, and peak capture is the point forecast at the hour of the observed peak as a share of the peak height. a, Storm windows, which are the forecast windows whose observed maximum reaches the gauge's 99.9th percentile, in two groups; skill is computed over all windows of a group together. b, The same two groups for the windows inside 2012 to 2014, for two training runs with the same seed. c, Skill from the mean RMSE of the gauges of each class; values in parentheses are 95\% intervals from a bootstrap over test gauges in a and over 11 ocean regions in c, each with 4{,}000 resamples.}\label{sitab:sep}
+\footnotesize\setlength{\tabcolsep}{4pt}\vspace{0.5em}
+\parbox{\textwidth}{\raggedright\textbf{a}\quad Storm windows at the test gauges, by the surge at nearby training gauges}\\[0.3em]
+\providecommand{\arraybackslash}{\let\\\tabularnewline}
+\begin{tabular}{p{0.38\textwidth}cccc}\toprule
+ & \begin{tabular}[b]{@{}c@{}}storm\\windows\end{tabular} & skill at 8 h (\%) & skill at 24 h (\%) & peak capture (\%)\\\midrule
+\raggedright\arraybackslash A training gauge within 500 km was at or above its own 99th percentile within 48 h of the peak & 981 & 37.8 (30.5 to 43.0) & 52.4 (46.4 to 56.2) & 65 (59 to 70)\\
+\raggedright\arraybackslash No training gauge within 500 km did so & 604 & 42.6 (36.8 to 49.6) & 30.1 (8.6 to 40.8) & 43 (33 to 49)\\
+\bottomrule\end{tabular}\\[1.0em]
+\parbox{\textwidth}{\raggedright\textbf{b}\quad Windows inside 2012 to 2014, for a run trained on all years (with) and a run trained without those years (without)}\\[0.3em]
+\begin{tabular}{p{0.33\textwidth}ccccccc}\toprule
+ & & \multicolumn{2}{c}{skill at 8 h (\%)} & \multicolumn{2}{c}{skill at 24 h (\%)} & \multicolumn{2}{c}{peak capture (\%)}\\\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}
+ & windows & with & without & with & without & with & without\\\midrule
+\multicolumn{8}{l}{\textit{Windows whose observed maximum reaches the gauge's 99.9th percentile (the storm windows of a)}}\\
+\raggedright\arraybackslash A training gauge within 500 km was at or above its 99th percentile & 152 & 29.8 & 33.2 & 54.6 & 52.5 & 69 & 68\\
+\raggedright\arraybackslash No such training gauge & 65 & 38.1 & 44.7 & 22.9 & 35.3 & 32 & 29\\
+\addlinespace
+\multicolumn{8}{l}{\textit{Windows whose observed maximum reaches the gauge's 99th percentile}}\\
+\raggedright\arraybackslash A training gauge within 500 km was at or above its 99th percentile & 976 & 37.1 & 37.5 & 53.9 & 51.3 & 67 & 66\\
+\raggedright\arraybackslash No such training gauge & 535 & 36.8 & 39.1 & 28.9 & 31.5 & 35 & 33\\
+\bottomrule\end{tabular}\\[1.0em]
+\parbox{\textwidth}{\raggedright\textbf{c}\quad Test gauges by the distance to the nearest training gauge}\\[0.3em]
+\begin{tabular}{lccc}\toprule
+Nearest training gauge & gauges & skill at 8 h (\%) & skill at 24 h (\%)\\\midrule
+Within 100 km & 40 & 29.9 (24.1 to 35.6) & 40.8 (37.3 to 44.9)\\
+100 to 250 km & 25 & 28.8 (23.9 to 32.9) & 28.0 (18.5 to 36.0)\\
+250 to 500 km & 4 & 23.1 ($-19.9$ to 35.8) & 15.9 ($-11.9$ to 40.9)\\
+Beyond 500 km & 15 & 35.7 (26.8 to 37.9) & 24.6 ($-2.2$ to 32.3)\\
+\bottomrule\end{tabular}
+\end{table}
