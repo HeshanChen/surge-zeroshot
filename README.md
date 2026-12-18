@@ -86,8 +86,8 @@ steps 1 to 3 rebuild it from public sources (hours of download plus CPU time).
 1. `python scripts/pipeline/download_gesla.py` (GESLA-3 water levels, public S3 bucket)
 2. `python scripts/pipeline/fetch_era5.py` (point forcing via the Open-Meteo historical archive, open, no registration)
 3. `python scripts/pipeline/batch_detide.py` (segmented harmonic detide, 30-day high-pass, QC)
-4. `python scripts/train.py --split catalog/exp_split_final.csv` (12 epochs; checkpoint selected by zero-shot skill on the 40-gauge validation fold, never the test fold)
-5. `python scripts/eval_full.py --model lstmq --ckpt models/deploy_760_best.pt --split exp_split_final.csv --tag myrun --continuous_only`
+4. `python scripts/train.py --split exp_split_final.csv` (12 epochs; checkpoint selected by zero-shot skill on the 40-gauge validation fold, never the test fold)
+5. `python scripts/eval_full.py --model lstmq --ckpt models/deploy_760_best.pt --split exp_split_final.csv --tag myrun --continuous_only --residual`
    (output format matches `outputs/eval_full_lstmq_v2final_cont.{csv,log}`)
 
 Steps 4 and 5 reproduce the deployment result from the frozen splits. `scripts/compare_cont.py` and
