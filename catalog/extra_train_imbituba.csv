@@ -1,0 +1,2 @@
+name,label,lat,lon,tidal_range_m,form_factor,surge,era5
+imbituba-718-bra-ibge_screened,Imbituba,-28.2311,-48.6503,0.863,0.669,data/rev1/brazil/surge/imbituba-718-bra-ibge_screened.parquet,data/rev1/brazil/era5/imbituba-718-bra-ibge.parquet

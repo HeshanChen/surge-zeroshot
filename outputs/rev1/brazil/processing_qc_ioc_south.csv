@@ -1,0 +1,5 @@
+name,status,span_years,gap_frac,n_hourly,reason
+tramandai-trai-bra-ioc,rejected,1.2,0.354,10500,<1.0yr valid
+imbituba-tuba-bra-ioc,rejected,1.09,0.384,9580,<1.0yr valid
+rio_grande-rig2-bra-ioc,rejected,1.2,0.539,10500,<1.0yr valid
+sao_jose_do_norte-sjno-bra-ioc,rejected,0.34,0.034,3012,<1.0yr valid

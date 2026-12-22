@@ -10,6 +10,11 @@ Release v1.1.0 (December 2026) accompanies the first revision of the manuscript.
 the supplementary tables added in the revision, and the figures redrawn for it. `docs/release_notes_v1.1.0.md` lists the
 additions and `docs/REVISION_RUNS.md` the new training runs.
 
+Release v1.2.0 (December 2026) accompanies the second revision. It adds the case study on the Brazilian coast (Supplementary
+Note 2, Supplementary Tables 17 and 18, Supplementary Fig. 9): the scripts that clean and process the Brazilian records, the
+evaluation at five gauges outside the dataset, six further trained models with the gauge Imbituba added to the training set,
+the result tables and the figure. `docs/release_notes_v1.2.0.md` lists the additions.
+
 The numbers of the submitted manuscript are asserted from the committed artifacts by two audit gates:
 
 ```bash
@@ -47,8 +52,10 @@ result tables and records the source of each in `outputs/rev1/si_tables/ledger_s
 | Skew surge (Methods) | `outputs/rev1/skew_surge.csv`; `scripts/experiments/rev1/skew_surge.py` |
 | Figures as printed in the revised manuscript | `outputs/rev1/paper_figures/*.pdf` with their scripts in `scripts/figures/rev1/`; the five figures that did not change are the files of v1.0.0 in `outputs/` |
 | The supplementary tables added in the revision | `scripts/experiments/rev1/make_si_tables.py` writes `outputs/rev1/si_tables/si_new_tables.tex` and `outputs/rev1/si_tables/ledger_si_tables.csv` (every printed number with the file and cell it comes from) |
+| **Added in the second revision (v1.2.0)** | |
+| Case study on the Brazilian coast: the records, skill at five gauges outside the dataset, one gauge added to training (Supplementary Note 2, Supplementary Tables 17 and 18, Supplementary Fig. 9) | `outputs/rev1/brazil/case_study_records_gesla3.csv`, `case_study_records_other_sources.csv`, `case_study_skill.csv`, `groups_imbituba_only_vs_base.csv`, `timesplit_imbituba_to2016{,_runs}.csv`, `tramandai_dense_runs.csv` and the tables of the record checks beside them; `outputs/rev1/paper_figures/brazil_added_gauge.pdf` with `brazil_added_gauge_values.csv`; `outputs/rev1/si_tables/si_case_study.tex` and `ledger_case_study.csv`; `models/deploy_760_plus_imbituba{,_to2016}_seed{1,2,3}_best.pt`; `catalog/extra_train_imbituba{,_to2016}.csv`; `scripts/experiments/rev1/brazil_*.py`, `train_extra_gauge.py`, `run_brazil_{added,to2016}.sh`, `make_case_study_tables.py` |
 
-Training logs exist for the seven runs made after run logging was added (September 2026) and for the 22 runs of the revision
+Training logs exist for the seven runs made after run logging was added (September 2026) and for the 28 runs of the two revisions
 (`outputs/train_lstmq_rev1_*.log`); the earlier runs are represented by their checkpoints and evaluation logs. Per-window predictions of the hydrodynamic comparison (160 MB) are
 regenerable with `scripts/experiments/eval_gtsm_symmetric.py` and are not committed.
 
@@ -64,14 +71,16 @@ scripts/
                    pinball scores, ENSO stratification, Chronos baseline, attention model training
   experiments/rev1/  experiments of the first revision: training chains (run_*.sh), reference forecasts, warning scores,
                    comparison with operational forecasts, checks of the weather input, separation of training and test
-                   data, shelf-width experiment, download scripts (dl_*), and the generator of the new supplementary tables
+                   data, shelf-width experiment, download scripts (dl_*), and the generator of the new supplementary tables;
+                   from v1.2.0 the case study on the Brazilian coast (brazil_*.py, train_extra_gauge.py, make_case_study_tables.py)
   figures/         every figure of the submitted manuscript, including the seismic-mask annex (tsunami_mask_annex.py)
   figures/rev1/    the figures redrawn for the revised manuscript
   verify_numbers_cont.py, verify_numbers.py   audit gates
   bootstrap_cis.py, compare_cont.py, audit2_numbers.py, summarize_eval_logs.py   derived tables and intervals
 catalog/           frozen splits (deployment, four rotations, ladder, ablations), station attributes, QC table,
                    cleaned station list, M7+ earthquake catalogue, rotation test-set domain classification
-models/            37 checkpoints of record: fifteen of the submitted version and the 22 runs of the revision (docs/REVISION_RUNS.md)
+models/            43 checkpoints of record: fifteen of the submitted version, the 22 runs of the first revision and the six
+                   runs of the case study (docs/REVISION_RUNS.md)
 outputs/           evaluation artifacts of record (per-gauge tables and full logs), provenance tables, figures
   rev1/            result tables of the revision, the figures as printed (paper_figures/), the generated tables (si_tables/)
 docs/              how the splits were built (SPLITS.md), experiment ledger, protocol and evaluation audits
@@ -108,6 +117,23 @@ evaluation tables; `extract_eot20_statics.py` and `fit_sigma_hat.py` regenerate 
 - Tables. `python scripts/experiments/rev1/make_si_tables.py` rebuilds the supplementary tables added in the revision from
   the result tables in `outputs/` and stops if a printed number does not match its source.
 
+### Case study on the Brazilian coast (v1.2.0)
+
+- Figure. `python scripts/experiments/rev1/brazil_added_gauge_figure.py` redraws Supplementary Fig. 9 from the released tables
+  in `outputs/rev1/brazil/`.
+- Records. The Brazilian records are not redistributed. `dl_ibge_daily.py`, `brazil_ibge_parse.py`, `brazil_ibge_daily.py`,
+  `brazil_ibge_composite.py`, `brazil_neighbour_screen.py` and `brazil_process.py` rebuild the IBGE records from the public
+  archive, `brazil_simcosta_hourly.py` and `brazil_simcosta_process.py` the Tramandaí record from a file of the SiMCosta data
+  portal, and `brazil_fetch_era5.py` fetches the forcing. `brazil_stations.py` lists the records and loads them.
+- Evaluation and training. `brazil_eval.py` scores a checkpoint at the gauges and `brazil_tramandai_dense.py` scores every
+  hourly window at Tramandaí. `run_brazil_added.sh` and `run_brazil_to2016.sh` train and score the six runs with Imbituba in
+  training (`train_extra_gauge.py`), and `brazil_groups.py` and `brazil_timesplit.py` compare the groups of runs. These
+  scripts need the rebuilt records.
+- Tables. `make_case_study_tables.py` wrote Supplementary Tables 17 and 18 and the note
+  (`outputs/rev1/si_tables/si_case_study.tex`) and checked every printed number against its source
+  (`outputs/rev1/si_tables/ledger_case_study.csv`); it also needs the rebuilt records. The result tables in
+  `outputs/rev1/brazil/` hold the rows and columns that the paper prints or draws.
+
 ## Data sources (all open)
 
 | Source | Use | Access |
@@ -117,7 +143,7 @@ evaluation tables; `extract_eot20_statics.py` and `fit_sigma_hat.py` regenerate 
 | EOT20 (SEANOE) | gauge-free tidal statics | open, no registration |
 | USGS M7+ catalogue | seismic (tsunami and seiche) masking | open |
 | GEFSv12 reforecast (AWS) | real-forecast forcing checks | open |
-| GTSM v3 surge reanalysis (Copernicus CDS) | hydrodynamic baseline, comparison only | registration (the only registered product; not part of the forecasting pipeline) |
+| GTSM v3 surge reanalysis (Copernicus CDS) | hydrodynamic baseline, comparison only | registration (not part of the forecasting pipeline) |
 | NOAA ESTOFS station forecasts (AWS bucket `noaa-gestofs-pds`) | operational surge forecasts at ten US test gauges | open; `dl_estofs_points.py` |
 | NOAA CO-OPS water levels and tide predictions (API) | observations at the ten US gauges of that comparison | open; `dl_coops.py` |
 | NOAA GEFS operational forecasts (AWS bucket `noaa-gefs-pds`) | forcing of the model in the comparison with operational forecasts | open; `dl_gefs_op.py` |
@@ -127,6 +153,10 @@ evaluation tables; `extract_eot20_statics.py` and `fit_sigma_hat.py` regenerate 
 | NOAA NCEI/WDS global historical tsunami database | check of the seismic mask | open; `dl_ncei_tsunami.py` |
 | IBTrACS v04r01 (NOAA NCEI) | tropical-cyclone tracks | open; file `IBTrACS.ALL.v04r01.nc` |
 | ETOPO 2022 (NOAA NCEI) | shelf width at each gauge | open |
+| IBGE RMPG, the permanent tide gauge network of Brazil (consolidated hourly series and raw daily files) | records of the case study on the Brazilian coast | open; `dl_ibge_daily.py` for the daily files |
+| UHSLC research quality hourly data | second copy of the IBGE records | open |
+| SiMCosta data portal | Tramandaí record of the case study | registration (not part of the forecasting pipeline) |
+| IOC Sea Level Station Monitoring Facility, Brazilian stations | comparison only | open; `dl_ioc_brazil_full.py` |
 
 ## License
 
@@ -136,12 +166,12 @@ Code and artifacts: MIT. The underlying third-party datasets retain their own li
 
 Each GitHub release of this repository is archived on Zenodo. The concept DOI 10.5281/zenodo.22787673 always resolves to
 the latest archived version; v1.0.0 (the submission release, September 2026) is 10.5281/zenodo.22787674, and v1.1.0 (first
-revision, December 2026) is archived under the same concept DOI.
+revision) and v1.2.0 (second revision), both of December 2026, are archived under the same concept DOI.
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22787673.svg)](https://doi.org/10.5281/zenodo.22787673)
 
 Software: Chen, H. and Kruczkiewicz, A. (2026). surge-zeroshot: code, frozen splits, evaluation protocol and trained models
-for "Storm surge forecasts from a global tide-gauge network" (v1.1.0). Zenodo. https://doi.org/10.5281/zenodo.22787673
+for "Storm surge forecasts from a global tide-gauge network" (v1.2.0). Zenodo. https://doi.org/10.5281/zenodo.22787673
 
 Manuscript: Chen, H. and Kruczkiewicz, A. (2026). Storm surge forecasts from a global tide-gauge network. Submitted.
 

@@ -1,0 +1,13 @@
+gauge,row,windows,base_runs,new_runs,base_min,base_mean,base_max,new_min,new_mean,new_max,d_mean,separate
+Macae,8 h,1188.0,4,3,-3.9,-1.6,1.1,1.7,2.9,4.8,4.5,above
+Macae,24 h,1188.0,4,3,8.8,9.7,10.8,10.9,13.2,15.6,3.5,above
+Macae,48 h,1188.0,4,3,24.9,25.9,27.0,28.2,29.2,31.1,3.4,above
+Arraial do Cabo,8 h,915.0,4,3,1.6,4.0,6.2,8.0,8.1,8.1,4.0,above
+Arraial do Cabo,24 h,915.0,4,3,8.2,10.3,11.5,12.9,15.4,18.0,5.2,above
+Arraial do Cabo,48 h,915.0,4,3,23.2,23.7,24.5,25.5,27.5,29.8,3.8,above
+Ubatuba,8 h,583.0,4,3,7.9,9.6,11.8,12.2,12.5,12.7,2.9,above
+Ubatuba,24 h,583.0,4,3,19.7,23.0,24.7,26.3,27.6,29.4,4.6,above
+Ubatuba,48 h,583.0,4,3,28.9,33.8,36.2,37.1,38.7,40.9,4.9,above
+84 test gauges,8 h,,4,3,30.2,30.4,30.7,30.1,30.2,30.3,-0.2,overlap
+84 test gauges,24 h,,4,3,33.6,34.2,34.7,34.0,34.4,34.7,0.2,overlap
+84 test gauges,48 h,,4,3,38.5,39.1,39.5,39.1,39.2,39.5,0.1,overlap

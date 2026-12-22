@@ -1,0 +1,5 @@
+status,n_gross_removed,span_years,gap_frac,n_hourly,n_tide_segments,M2_cm,n_spike_removed,mean_cm,std_cm,M2_leak_cm,lowfreq_frac_pct,name,lat,hours_before,removed_neighbour,removed_jump,valid_years,calendar_span_rule,surge_p999_cm,surge_max_cm,surge_min_cm
+ok,0,24.43,0.137,214198,4,13.3,791,-0.04,16.98,0.24,1.1,imbituba-718-bra-ibge_screened,-28.2311,185509,247,470,20.88,26,59.0,83.9,-77.9
+ok,0,13.88,0.263,121684,2,38.1,34,-0.01,11.44,0.02,1.4,macae-719-bra-ibge_screened,-22.3856,89668,43,0,10.06,15,40.4,50.8,-42.6
+ok,0,8.4,0.024,73614,2,32.4,54,0.01,10.11,0.08,1.4,arraial_do_cabo-178-bra-ibge_screened,-22.9725,71869,36,7,8.19,9,34.1,63.1,-43.4
+ok,0,4.1,0.052,35978,1,30.8,15,0.01,15.31,0.01,1.2,ubatuba-282a-bra-uhslc_screened,-23.5,34187,0,63,3.89,5,49.0,69.0,-65.6

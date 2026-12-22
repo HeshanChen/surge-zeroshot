@@ -93,3 +93,19 @@ comes from in `outputs/rev1/si_tables/ledger_si_tables.csv`. The values are ther
 | Methods, skew surge | `outputs/rev1/skew_surge.csv` | `scripts/experiments/rev1/skew_surge.py` |
 | Methods, seismic mask against the tsunami database | `outputs/rev1/seismic_mask_check.csv`, `catalog/rev1_seismic_confirmed_pairs.csv` | `scripts/experiments/rev1/seismic_mask_check.py` |
 | Columns added to Supplementary Table 8 (coverage in the withheld regions) and Supplementary Table 12b (all leads) | `outputs/eval_full_lstmq_v2rot{jp,eu,na,ocr2}_cont.log`, `outputs/eval_pinball_cont.log`, `outputs/rev1/warning_pinball_by_lead.csv` | `scripts/eval_full.py`, `scripts/experiments/eval_pinball.py`, `scripts/experiments/rev1/warning_metrics.py` |
+
+## Second revision (v1.2.0)
+
+The case study on the Brazilian coast (Supplementary Note 2, Supplementary Tables 17 and 18, Supplementary Fig. 9) is generated
+by `scripts/experiments/rev1/make_case_study_tables.py`, which asserts every number of the note against the result tables and
+records the source of each printed number in `outputs/rev1/si_tables/ledger_case_study.csv`. The values are therefore not
+repeated here.
+
+| Element of the revised manuscript | Artifact | Producing script |
+|---|---|---|
+| Supplementary Table 17, Brazilian sea level records | `outputs/rev1/brazil/case_study_records_gesla3.csv`, `case_study_records_other_sources.csv`, `ibge_parse_summary.csv`, `processing_qc_screened.csv`, `processing_qc_ioc_south.csv` | `scripts/experiments/rev1/brazil_ibge_parse.py`, `brazil_neighbour_screen.py`, `brazil_ioc_hourly.py`, `make_case_study_tables.py` |
+| Supplementary Table 18, skill at five gauges outside the dataset | `outputs/rev1/brazil/case_study_skill.csv`, `tramandai_dense_runs.csv` | `scripts/experiments/rev1/brazil_eval.py`, `brazil_tramandai_dense.py` |
+| Supplementary Note 2, one gauge added to training | `outputs/rev1/brazil/groups_imbituba_only_vs_base.csv`, `timesplit_imbituba_to2016.csv`, `timesplit_imbituba_to2016_runs.csv`, `tramandai_dense_runs.csv` | `scripts/experiments/rev1/brazil_groups.py`, `brazil_timesplit.py`, `brazil_tramandai_dense.py` |
+| Supplementary Note 2, clock of the Imbituba record | `outputs/rev1/brazil/clock_check_windows.csv` | `scripts/experiments/rev1/brazil_clock_check.py` |
+| Supplementary Note 2, delay of the surge along the coast and skill at the two training gauges of this coast | `outputs/rev1/brazil/propagation_from_imbituba.csv`, `training_gauges_on_this_coast.csv` | written while the records were reviewed: lagged correlation of the daily-mean surge of two records, and the evaluation of `brazil_eval.py` applied to two training gauges |
+| Supplementary Fig. 9 | `outputs/rev1/paper_figures/brazil_added_gauge.pdf`, `brazil_added_gauge_values.csv` | `scripts/experiments/rev1/brazil_added_gauge_figure.py` |

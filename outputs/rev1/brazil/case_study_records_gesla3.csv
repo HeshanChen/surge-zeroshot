@@ -1,0 +1,36 @@
+record,years,calendar_years,hourly_values,status
+"Belem (USCGS), 229a",1955 to 1968,14,"122,733",Fewer than 15 calendar years
+"Cananeia, 281a",1954 to 2006,53,"463,245",Training set
+"Cananeia, 281b",2014 to 2016,3,"24,092",Fewer than 15 calendar years
+"Canavieiras (USCGS), 707a",1956 to 1961,6,"51,861",Fewer than 15 calendar years
+"Fernando de Noronha, 203a",1982 to 1983,2,"5,586",Fewer than 15 calendar years
+"Fernando de Noronha, 203b",1984 to 1985,2,"13,798",Fewer than 15 calendar years
+"Fernando de Noronha, 203c",1985 to 1986,2,"9,923",Fewer than 15 calendar years
+"Fortaleza, 283b",1995 to 1998,4,"20,544",Fewer than 15 calendar years
+"Fortaleza, 283c",2008 to 2018,11,"93,919",Fewer than 15 calendar years
+"Fortaleza (USCGS), 283a",1955 to 1968,14,"122,733",Fewer than 15 calendar years
+"Ilha Fiscal, Rio de Janeiro, 280a",1963 to 2013,51,"446,301",Training set
+"Imbituba, 718a",2001 to 2010,10,"82,041",Fewer than 15 calendar years
+"Luis Correia, 711a",1984 to 1985,2,"9,073",Fewer than 15 calendar years
+"Macae, 719a",2001 to 2008,8,"65,475",Fewer than 15 calendar years
+"Ponta da Madeira, 715a",1988 to 2003,16,"140,253",Test set
+"Natal, 202a",1982 to 1983,2,"3,639",Fewer than 15 calendar years
+"Natal, 202b",1983 to 1984,2,"5,290",Fewer than 15 calendar years
+"Natal, 202c",1984 to 1985,2,"15,452",Fewer than 15 calendar years
+"St Peter and St Paul Rocks, 201a",1982 to 1985,4,"26,702",Fewer than 15 calendar years
+"Recife (USCGS), 712a",1955 to 1968,14,"116,833",Fewer than 15 calendar years
+"Rio de Janeiro (CG), 709a",1955 to 1968,14,"122,724",Fewer than 15 calendar years
+"Rio Grande, 714a",1981 to 2003,23,"197,349","Rejected, 77% of hours missing"
+"Salvador, 708b",2004 to 2018,15,"124,881",Training set
+"Salvador (USCGS), 708a",1955 to 1964,10,"87,669",Fewer than 15 calendar years
+"Santana, 716a",1970 to 1972,3,"18,912",Fewer than 15 calendar years
+"Santana, 716b",1975 to 1976,2,"17,541",Fewer than 15 calendar years
+"Santana, 716c",1984 to 1985,2,"13,128",Fewer than 15 calendar years
+"Santana, 716d",1996 to 1997,2,"8,616",Fewer than 15 calendar years
+"Santana, 716e",2006 to 2007,2,"17,517",Fewer than 15 calendar years
+"Santana (SSN), 717a",1994 to 1995,2,"6,744",Fewer than 15 calendar years
+"Santana (SSN), 717b",1999 to 2000,2,"9,504",Fewer than 15 calendar years
+"Suape, 710a",1982 to 1984,3,"18,264",Fewer than 15 calendar years
+"Termisa, 284a",1993 to 1995,3,"16,056",Fewer than 15 calendar years
+"Trindade, 204a",1983 to 1983,1,"1,363",Fewer than 15 calendar years
+"Ubatuba, 282a",2013 to 2017,5,"35,978",Fewer than 15 calendar years

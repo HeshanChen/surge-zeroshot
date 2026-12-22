@@ -1,0 +1,401 @@
+gauge,cls,windows,row,group,run,skill
+Arraial do Cabo,after,915,4 h,base,v2final,-5.277
+Arraial do Cabo,after,915,4 h,base,rev1_A1,3.65
+Arraial do Cabo,after,915,4 h,base,rev1_A2,-1.973
+Arraial do Cabo,after,915,4 h,base,rev1_A3,1.715
+Arraial do Cabo,after,915,4 h,full,rev1_F1,4.453
+Arraial do Cabo,after,915,4 h,full,rev1_F2,4.749
+Arraial do Cabo,after,915,4 h,full,rev1_F3,4.096
+Arraial do Cabo,after,915,4 h,cut,rev1_G1,1.069
+Arraial do Cabo,after,915,4 h,cut,rev1_G2,4.288
+Arraial do Cabo,after,915,4 h,cut,rev1_G3,1.409
+Arraial do Cabo,after,915,8 h,base,v2final,3.279
+Arraial do Cabo,after,915,8 h,base,rev1_A1,4.976
+Arraial do Cabo,after,915,8 h,base,rev1_A2,1.564
+Arraial do Cabo,after,915,8 h,base,rev1_A3,6.233
+Arraial do Cabo,after,915,8 h,full,rev1_F1,8.076
+Arraial do Cabo,after,915,8 h,full,rev1_F2,8.094
+Arraial do Cabo,after,915,8 h,full,rev1_F3,8.005
+Arraial do Cabo,after,915,8 h,cut,rev1_G1,3.896
+Arraial do Cabo,after,915,8 h,cut,rev1_G2,9.533
+Arraial do Cabo,after,915,8 h,cut,rev1_G3,5.741
+Arraial do Cabo,after,915,12 h,base,v2final,1.345
+Arraial do Cabo,after,915,12 h,base,rev1_A1,4.112
+Arraial do Cabo,after,915,12 h,base,rev1_A2,-0.879
+Arraial do Cabo,after,915,12 h,base,rev1_A3,4.523
+Arraial do Cabo,after,915,12 h,full,rev1_F1,9.296
+Arraial do Cabo,after,915,12 h,full,rev1_F2,1.895
+Arraial do Cabo,after,915,12 h,full,rev1_F3,6.037
+Arraial do Cabo,after,915,12 h,cut,rev1_G1,4.565
+Arraial do Cabo,after,915,12 h,cut,rev1_G2,7.789
+Arraial do Cabo,after,915,12 h,cut,rev1_G3,5.593
+Arraial do Cabo,after,915,24 h,base,v2final,10.193
+Arraial do Cabo,after,915,24 h,base,rev1_A1,11.498
+Arraial do Cabo,after,915,24 h,base,rev1_A2,8.247
+Arraial do Cabo,after,915,24 h,base,rev1_A3,11.176
+Arraial do Cabo,after,915,24 h,full,rev1_F1,18.039
+Arraial do Cabo,after,915,24 h,full,rev1_F2,12.926
+Arraial do Cabo,after,915,24 h,full,rev1_F3,15.432
+Arraial do Cabo,after,915,24 h,cut,rev1_G1,12.726
+Arraial do Cabo,after,915,24 h,cut,rev1_G2,14.027
+Arraial do Cabo,after,915,24 h,cut,rev1_G3,13.868
+Arraial do Cabo,after,915,48 h,base,v2final,23.708
+Arraial do Cabo,after,915,48 h,base,rev1_A1,24.511
+Arraial do Cabo,after,915,48 h,base,rev1_A2,23.223
+Arraial do Cabo,after,915,48 h,base,rev1_A3,23.218
+Arraial do Cabo,after,915,48 h,full,rev1_F1,29.819
+Arraial do Cabo,after,915,48 h,full,rev1_F2,25.505
+Arraial do Cabo,after,915,48 h,full,rev1_F3,27.238
+Arraial do Cabo,after,915,48 h,cut,rev1_G1,25.368
+Arraial do Cabo,after,915,48 h,cut,rev1_G2,28.443
+Arraial do Cabo,after,915,48 h,cut,rev1_G3,26.467
+Ubatuba,after,81,4 h,base,v2final,3.523
+Ubatuba,after,81,4 h,base,rev1_A1,2.619
+Ubatuba,after,81,4 h,base,rev1_A2,2.374
+Ubatuba,after,81,4 h,base,rev1_A3,-5.183
+Ubatuba,after,81,4 h,full,rev1_F1,2.085
+Ubatuba,after,81,4 h,full,rev1_F2,2.789
+Ubatuba,after,81,4 h,full,rev1_F3,0.351
+Ubatuba,after,81,4 h,cut,rev1_G1,4.715
+Ubatuba,after,81,4 h,cut,rev1_G2,-0.905
+Ubatuba,after,81,4 h,cut,rev1_G3,0.482
+Ubatuba,after,81,8 h,base,v2final,9.24
+Ubatuba,after,81,8 h,base,rev1_A1,5.119
+Ubatuba,after,81,8 h,base,rev1_A2,4.02
+Ubatuba,after,81,8 h,base,rev1_A3,7.673
+Ubatuba,after,81,8 h,full,rev1_F1,10.651
+Ubatuba,after,81,8 h,full,rev1_F2,11.869
+Ubatuba,after,81,8 h,full,rev1_F3,7.699
+Ubatuba,after,81,8 h,cut,rev1_G1,2.215
+Ubatuba,after,81,8 h,cut,rev1_G2,10.44
+Ubatuba,after,81,8 h,cut,rev1_G3,11.982
+Ubatuba,after,81,12 h,base,v2final,8.727
+Ubatuba,after,81,12 h,base,rev1_A1,-2.91
+Ubatuba,after,81,12 h,base,rev1_A2,4.591
+Ubatuba,after,81,12 h,base,rev1_A3,11.198
+Ubatuba,after,81,12 h,full,rev1_F1,15.041
+Ubatuba,after,81,12 h,full,rev1_F2,18.097
+Ubatuba,after,81,12 h,full,rev1_F3,7.992
+Ubatuba,after,81,12 h,cut,rev1_G1,2.696
+Ubatuba,after,81,12 h,cut,rev1_G2,10.644
+Ubatuba,after,81,12 h,cut,rev1_G3,8.306
+Ubatuba,after,81,24 h,base,v2final,23.774
+Ubatuba,after,81,24 h,base,rev1_A1,15.328
+Ubatuba,after,81,24 h,base,rev1_A2,19.266
+Ubatuba,after,81,24 h,base,rev1_A3,22.19
+Ubatuba,after,81,24 h,full,rev1_F1,26.829
+Ubatuba,after,81,24 h,full,rev1_F2,29.023
+Ubatuba,after,81,24 h,full,rev1_F3,28.704
+Ubatuba,after,81,24 h,cut,rev1_G1,20.193
+Ubatuba,after,81,24 h,cut,rev1_G2,21.295
+Ubatuba,after,81,24 h,cut,rev1_G3,24.538
+Ubatuba,after,81,48 h,base,v2final,28.222
+Ubatuba,after,81,48 h,base,rev1_A1,30.489
+Ubatuba,after,81,48 h,base,rev1_A2,29.54
+Ubatuba,after,81,48 h,base,rev1_A3,31.864
+Ubatuba,after,81,48 h,full,rev1_F1,35.179
+Ubatuba,after,81,48 h,full,rev1_F2,33.385
+Ubatuba,after,81,48 h,full,rev1_F3,34.035
+Ubatuba,after,81,48 h,cut,rev1_G1,30.394
+Ubatuba,after,81,48 h,cut,rev1_G2,35.723
+Ubatuba,after,81,48 h,cut,rev1_G3,36.012
+Imbituba,after,352,4 h,base,v2final,7.317
+Imbituba,after,352,4 h,base,rev1_A1,16.15
+Imbituba,after,352,4 h,base,rev1_A2,8.021
+Imbituba,after,352,4 h,base,rev1_A3,10.95
+Imbituba,after,352,4 h,full,rev1_F1,14.131
+Imbituba,after,352,4 h,full,rev1_F2,16.57
+Imbituba,after,352,4 h,full,rev1_F3,15.772
+Imbituba,after,352,4 h,cut,rev1_G1,17.016
+Imbituba,after,352,4 h,cut,rev1_G2,14.284
+Imbituba,after,352,4 h,cut,rev1_G3,7.592
+Imbituba,after,352,8 h,base,v2final,10.209
+Imbituba,after,352,8 h,base,rev1_A1,17.733
+Imbituba,after,352,8 h,base,rev1_A2,9.235
+Imbituba,after,352,8 h,base,rev1_A3,14.543
+Imbituba,after,352,8 h,full,rev1_F1,19.261
+Imbituba,after,352,8 h,full,rev1_F2,22.896
+Imbituba,after,352,8 h,full,rev1_F3,22.514
+Imbituba,after,352,8 h,cut,rev1_G1,17.714
+Imbituba,after,352,8 h,cut,rev1_G2,21.527
+Imbituba,after,352,8 h,cut,rev1_G3,16.323
+Imbituba,after,352,12 h,base,v2final,11.213
+Imbituba,after,352,12 h,base,rev1_A1,11.987
+Imbituba,after,352,12 h,base,rev1_A2,7.264
+Imbituba,after,352,12 h,base,rev1_A3,12.703
+Imbituba,after,352,12 h,full,rev1_F1,18.312
+Imbituba,after,352,12 h,full,rev1_F2,18.471
+Imbituba,after,352,12 h,full,rev1_F3,18.539
+Imbituba,after,352,12 h,cut,rev1_G1,19.189
+Imbituba,after,352,12 h,cut,rev1_G2,18.771
+Imbituba,after,352,12 h,cut,rev1_G3,16.89
+Imbituba,after,352,24 h,base,v2final,21.293
+Imbituba,after,352,24 h,base,rev1_A1,16.015
+Imbituba,after,352,24 h,base,rev1_A2,16.728
+Imbituba,after,352,24 h,base,rev1_A3,23.125
+Imbituba,after,352,24 h,full,rev1_F1,29.741
+Imbituba,after,352,24 h,full,rev1_F2,26.388
+Imbituba,after,352,24 h,full,rev1_F3,24.76
+Imbituba,after,352,24 h,cut,rev1_G1,27.091
+Imbituba,after,352,24 h,cut,rev1_G2,25.563
+Imbituba,after,352,24 h,cut,rev1_G3,25.038
+Imbituba,after,352,48 h,base,v2final,28.115
+Imbituba,after,352,48 h,base,rev1_A1,20.77
+Imbituba,after,352,48 h,base,rev1_A2,28.768
+Imbituba,after,352,48 h,base,rev1_A3,30.595
+Imbituba,after,352,48 h,full,rev1_F1,36.543
+Imbituba,after,352,48 h,full,rev1_F2,33.487
+Imbituba,after,352,48 h,full,rev1_F3,31.063
+Imbituba,after,352,48 h,cut,rev1_G1,33.783
+Imbituba,after,352,48 h,cut,rev1_G2,33.796
+Imbituba,after,352,48 h,cut,rev1_G3,32.623
+"2 never-trained gauges together (Arraial do Cabo, Ubatuba)",after,996,4 h,base,v2final,0.399
+"2 never-trained gauges together (Arraial do Cabo, Ubatuba)",after,996,4 h,base,rev1_A1,2.985
+"2 never-trained gauges together (Arraial do Cabo, Ubatuba)",after,996,4 h,base,rev1_A2,0.831
+"2 never-trained gauges together (Arraial do Cabo, Ubatuba)",after,996,4 h,base,rev1_A3,-2.734
+"2 never-trained gauges together (Arraial do Cabo, Ubatuba)",after,996,4 h,full,rev1_F1,2.926
+"2 never-trained gauges together (Arraial do Cabo, Ubatuba)",after,996,4 h,full,rev1_F2,3.485
+"2 never-trained gauges together (Arraial do Cabo, Ubatuba)",after,996,4 h,full,rev1_F3,1.681
+"2 never-trained gauges together (Arraial do Cabo, Ubatuba)",after,996,4 h,cut,rev1_G1,3.421
+"2 never-trained gauges together (Arraial do Cabo, Ubatuba)",after,996,4 h,cut,rev1_G2,0.939
+"2 never-trained gauges together (Arraial do Cabo, Ubatuba)",after,996,4 h,cut,rev1_G3,0.811
+"2 never-trained gauges together (Arraial do Cabo, Ubatuba)",after,996,8 h,base,v2final,7.209
+"2 never-trained gauges together (Arraial do Cabo, Ubatuba)",after,996,8 h,base,rev1_A1,5.07
+"2 never-trained gauges together (Arraial do Cabo, Ubatuba)",after,996,8 h,base,rev1_A2,3.183
+"2 never-trained gauges together (Arraial do Cabo, Ubatuba)",after,996,8 h,base,rev1_A3,7.182
+"2 never-trained gauges together (Arraial do Cabo, Ubatuba)",after,996,8 h,full,rev1_F1,9.773
+"2 never-trained gauges together (Arraial do Cabo, Ubatuba)",after,996,8 h,full,rev1_F2,10.583
+"2 never-trained gauges together (Arraial do Cabo, Ubatuba)",after,996,8 h,full,rev1_F3,7.803
+"2 never-trained gauges together (Arraial do Cabo, Ubatuba)",after,996,8 h,cut,rev1_G1,2.788
+"2 never-trained gauges together (Arraial do Cabo, Ubatuba)",after,996,8 h,cut,rev1_G2,10.131
+"2 never-trained gauges together (Arraial do Cabo, Ubatuba)",after,996,8 h,cut,rev1_G3,9.855
+"2 never-trained gauges together (Arraial do Cabo, Ubatuba)",after,996,12 h,base,v2final,6.092
+"2 never-trained gauges together (Arraial do Cabo, Ubatuba)",after,996,12 h,base,rev1_A1,-0.403
+"2 never-trained gauges together (Arraial do Cabo, Ubatuba)",after,996,12 h,base,rev1_A2,2.638
+"2 never-trained gauges together (Arraial do Cabo, Ubatuba)",after,996,12 h,base,rev1_A3,8.815
+"2 never-trained gauges together (Arraial do Cabo, Ubatuba)",after,996,12 h,full,rev1_F1,12.99
+"2 never-trained gauges together (Arraial do Cabo, Ubatuba)",after,996,12 h,full,rev1_F2,12.313
+"2 never-trained gauges together (Arraial do Cabo, Ubatuba)",after,996,12 h,full,rev1_F3,7.294
+"2 never-trained gauges together (Arraial do Cabo, Ubatuba)",after,996,12 h,cut,rev1_G1,3.363
+"2 never-trained gauges together (Arraial do Cabo, Ubatuba)",after,996,12 h,cut,rev1_G2,9.625
+"2 never-trained gauges together (Arraial do Cabo, Ubatuba)",after,996,12 h,cut,rev1_G3,7.338
+"2 never-trained gauges together (Arraial do Cabo, Ubatuba)",after,996,24 h,base,v2final,19.065
+"2 never-trained gauges together (Arraial do Cabo, Ubatuba)",after,996,24 h,base,rev1_A1,14.0
+"2 never-trained gauges together (Arraial do Cabo, Ubatuba)",after,996,24 h,base,rev1_A2,15.445
+"2 never-trained gauges together (Arraial do Cabo, Ubatuba)",after,996,24 h,base,rev1_A3,18.371
+"2 never-trained gauges together (Arraial do Cabo, Ubatuba)",after,996,24 h,full,rev1_F1,23.781
+"2 never-trained gauges together (Arraial do Cabo, Ubatuba)",after,996,24 h,full,rev1_F2,23.441
+"2 never-trained gauges together (Arraial do Cabo, Ubatuba)",after,996,24 h,full,rev1_F3,24.101
+"2 never-trained gauges together (Arraial do Cabo, Ubatuba)",after,996,24 h,cut,rev1_G1,17.604
+"2 never-trained gauges together (Arraial do Cabo, Ubatuba)",after,996,24 h,cut,rev1_G2,18.775
+"2 never-trained gauges together (Arraial do Cabo, Ubatuba)",after,996,24 h,cut,rev1_G3,20.838
+"2 never-trained gauges together (Arraial do Cabo, Ubatuba)",after,996,48 h,base,v2final,26.605
+"2 never-trained gauges together (Arraial do Cabo, Ubatuba)",after,996,48 h,base,rev1_A1,28.346
+"2 never-trained gauges together (Arraial do Cabo, Ubatuba)",after,996,48 h,base,rev1_A2,27.276
+"2 never-trained gauges together (Arraial do Cabo, Ubatuba)",after,996,48 h,base,rev1_A3,28.766
+"2 never-trained gauges together (Arraial do Cabo, Ubatuba)",after,996,48 h,full,rev1_F1,33.258
+"2 never-trained gauges together (Arraial do Cabo, Ubatuba)",after,996,48 h,full,rev1_F2,30.561
+"2 never-trained gauges together (Arraial do Cabo, Ubatuba)",after,996,48 h,full,rev1_F3,31.599
+"2 never-trained gauges together (Arraial do Cabo, Ubatuba)",after,996,48 h,cut,rev1_G1,28.593
+"2 never-trained gauges together (Arraial do Cabo, Ubatuba)",after,996,48 h,cut,rev1_G2,33.114
+"2 never-trained gauges together (Arraial do Cabo, Ubatuba)",after,996,48 h,cut,rev1_G3,32.592
+Ubatuba,concurrent,377,4 h,base,v2final,6.704
+Ubatuba,concurrent,377,4 h,base,rev1_A1,10.106
+Ubatuba,concurrent,377,4 h,base,rev1_A2,4.129
+Ubatuba,concurrent,377,4 h,base,rev1_A3,7.967
+Ubatuba,concurrent,377,4 h,full,rev1_F1,12.239
+Ubatuba,concurrent,377,4 h,full,rev1_F2,6.702
+Ubatuba,concurrent,377,4 h,full,rev1_F3,9.814
+Ubatuba,concurrent,377,4 h,cut,rev1_G1,7.81
+Ubatuba,concurrent,377,4 h,cut,rev1_G2,10.251
+Ubatuba,concurrent,377,4 h,cut,rev1_G3,8.191
+Ubatuba,concurrent,377,8 h,base,v2final,9.593
+Ubatuba,concurrent,377,8 h,base,rev1_A1,11.459
+Ubatuba,concurrent,377,8 h,base,rev1_A2,7.945
+Ubatuba,concurrent,377,8 h,base,rev1_A3,12.01
+Ubatuba,concurrent,377,8 h,full,rev1_F1,12.291
+Ubatuba,concurrent,377,8 h,full,rev1_F2,12.877
+Ubatuba,concurrent,377,8 h,full,rev1_F3,12.926
+Ubatuba,concurrent,377,8 h,cut,rev1_G1,9.55
+Ubatuba,concurrent,377,8 h,cut,rev1_G2,12.076
+Ubatuba,concurrent,377,8 h,cut,rev1_G3,12.267
+Ubatuba,concurrent,377,12 h,base,v2final,13.337
+Ubatuba,concurrent,377,12 h,base,rev1_A1,14.284
+Ubatuba,concurrent,377,12 h,base,rev1_A2,10.918
+Ubatuba,concurrent,377,12 h,base,rev1_A3,14.339
+Ubatuba,concurrent,377,12 h,full,rev1_F1,16.029
+Ubatuba,concurrent,377,12 h,full,rev1_F2,13.109
+Ubatuba,concurrent,377,12 h,full,rev1_F3,15.107
+Ubatuba,concurrent,377,12 h,cut,rev1_G1,13.514
+Ubatuba,concurrent,377,12 h,cut,rev1_G2,13.689
+Ubatuba,concurrent,377,12 h,cut,rev1_G3,12.539
+Ubatuba,concurrent,377,24 h,base,v2final,19.633
+Ubatuba,concurrent,377,24 h,base,rev1_A1,26.902
+Ubatuba,concurrent,377,24 h,base,rev1_A2,26.128
+Ubatuba,concurrent,377,24 h,base,rev1_A3,24.734
+Ubatuba,concurrent,377,24 h,full,rev1_F1,30.384
+Ubatuba,concurrent,377,24 h,full,rev1_F2,26.969
+Ubatuba,concurrent,377,24 h,full,rev1_F3,26.982
+Ubatuba,concurrent,377,24 h,cut,rev1_G1,26.808
+Ubatuba,concurrent,377,24 h,cut,rev1_G2,25.682
+Ubatuba,concurrent,377,24 h,cut,rev1_G3,24.272
+Ubatuba,concurrent,377,48 h,base,v2final,27.537
+Ubatuba,concurrent,377,48 h,base,rev1_A1,36.254
+Ubatuba,concurrent,377,48 h,base,rev1_A2,34.909
+Ubatuba,concurrent,377,48 h,base,rev1_A3,34.189
+Ubatuba,concurrent,377,48 h,full,rev1_F1,40.618
+Ubatuba,concurrent,377,48 h,full,rev1_F2,37.893
+Ubatuba,concurrent,377,48 h,full,rev1_F3,36.628
+Ubatuba,concurrent,377,48 h,cut,rev1_G1,37.664
+Ubatuba,concurrent,377,48 h,cut,rev1_G2,37.634
+Ubatuba,concurrent,377,48 h,cut,rev1_G3,37.232
+Macae,concurrent,877,4 h,base,v2final,-8.104
+Macae,concurrent,877,4 h,base,rev1_A1,0.407
+Macae,concurrent,877,4 h,base,rev1_A2,-5.269
+Macae,concurrent,877,4 h,base,rev1_A3,-6.951
+Macae,concurrent,877,4 h,full,rev1_F1,-1.992
+Macae,concurrent,877,4 h,full,rev1_F2,-0.405
+Macae,concurrent,877,4 h,full,rev1_F3,-2.412
+Macae,concurrent,877,4 h,cut,rev1_G1,1.718
+Macae,concurrent,877,4 h,cut,rev1_G2,-3.561
+Macae,concurrent,877,4 h,cut,rev1_G3,-2.178
+Macae,concurrent,877,8 h,base,v2final,-2.839
+Macae,concurrent,877,8 h,base,rev1_A1,0.669
+Macae,concurrent,877,8 h,base,rev1_A2,-3.427
+Macae,concurrent,877,8 h,base,rev1_A3,-1.297
+Macae,concurrent,877,8 h,full,rev1_F1,4.714
+Macae,concurrent,877,8 h,full,rev1_F2,2.53
+Macae,concurrent,877,8 h,full,rev1_F3,1.646
+Macae,concurrent,877,8 h,cut,rev1_G1,3.219
+Macae,concurrent,877,8 h,cut,rev1_G2,2.184
+Macae,concurrent,877,8 h,cut,rev1_G3,3.189
+Macae,concurrent,877,12 h,base,v2final,0.88
+Macae,concurrent,877,12 h,base,rev1_A1,2.126
+Macae,concurrent,877,12 h,base,rev1_A2,1.342
+Macae,concurrent,877,12 h,base,rev1_A3,1.315
+Macae,concurrent,877,12 h,full,rev1_F1,8.015
+Macae,concurrent,877,12 h,full,rev1_F2,4.521
+Macae,concurrent,877,12 h,full,rev1_F3,5.838
+Macae,concurrent,877,12 h,cut,rev1_G1,4.673
+Macae,concurrent,877,12 h,cut,rev1_G2,3.884
+Macae,concurrent,877,12 h,cut,rev1_G3,4.762
+Macae,concurrent,877,24 h,base,v2final,10.305
+Macae,concurrent,877,24 h,base,rev1_A1,11.466
+Macae,concurrent,877,24 h,base,rev1_A2,11.011
+Macae,concurrent,877,24 h,base,rev1_A3,9.553
+Macae,concurrent,877,24 h,full,rev1_F1,16.536
+Macae,concurrent,877,24 h,full,rev1_F2,12.204
+Macae,concurrent,877,24 h,full,rev1_F3,14.603
+Macae,concurrent,877,24 h,cut,rev1_G1,12.188
+Macae,concurrent,877,24 h,cut,rev1_G2,9.624
+Macae,concurrent,877,24 h,cut,rev1_G3,11.144
+Macae,concurrent,877,48 h,base,v2final,25.615
+Macae,concurrent,877,48 h,base,rev1_A1,26.197
+Macae,concurrent,877,48 h,base,rev1_A2,27.736
+Macae,concurrent,877,48 h,base,rev1_A3,26.011
+Macae,concurrent,877,48 h,full,rev1_F1,31.17
+Macae,concurrent,877,48 h,full,rev1_F2,28.844
+Macae,concurrent,877,48 h,full,rev1_F3,29.548
+Macae,concurrent,877,48 h,cut,rev1_G1,27.388
+Macae,concurrent,877,48 h,cut,rev1_G2,27.41
+Macae,concurrent,877,48 h,cut,rev1_G3,27.306
+Imbituba,concurrent,1095,4 h,base,v2final,23.946
+Imbituba,concurrent,1095,4 h,base,rev1_A1,30.024
+Imbituba,concurrent,1095,4 h,base,rev1_A2,25.394
+Imbituba,concurrent,1095,4 h,base,rev1_A3,25.153
+Imbituba,concurrent,1095,4 h,full,rev1_F1,26.642
+Imbituba,concurrent,1095,4 h,full,rev1_F2,27.39
+Imbituba,concurrent,1095,4 h,full,rev1_F3,28.728
+Imbituba,concurrent,1095,4 h,cut,rev1_G1,28.252
+Imbituba,concurrent,1095,4 h,cut,rev1_G2,25.985
+Imbituba,concurrent,1095,4 h,cut,rev1_G3,24.088
+Imbituba,concurrent,1095,8 h,base,v2final,20.814
+Imbituba,concurrent,1095,8 h,base,rev1_A1,25.234
+Imbituba,concurrent,1095,8 h,base,rev1_A2,20.778
+Imbituba,concurrent,1095,8 h,base,rev1_A3,21.934
+Imbituba,concurrent,1095,8 h,full,rev1_F1,25.37
+Imbituba,concurrent,1095,8 h,full,rev1_F2,28.674
+Imbituba,concurrent,1095,8 h,full,rev1_F3,28.271
+Imbituba,concurrent,1095,8 h,cut,rev1_G1,24.436
+Imbituba,concurrent,1095,8 h,cut,rev1_G2,25.886
+Imbituba,concurrent,1095,8 h,cut,rev1_G3,25.348
+Imbituba,concurrent,1095,12 h,base,v2final,12.67
+Imbituba,concurrent,1095,12 h,base,rev1_A1,12.488
+Imbituba,concurrent,1095,12 h,base,rev1_A2,6.868
+Imbituba,concurrent,1095,12 h,base,rev1_A3,13.563
+Imbituba,concurrent,1095,12 h,full,rev1_F1,19.13
+Imbituba,concurrent,1095,12 h,full,rev1_F2,17.706
+Imbituba,concurrent,1095,12 h,full,rev1_F3,18.329
+Imbituba,concurrent,1095,12 h,cut,rev1_G1,16.551
+Imbituba,concurrent,1095,12 h,cut,rev1_G2,17.263
+Imbituba,concurrent,1095,12 h,cut,rev1_G3,18.847
+Imbituba,concurrent,1095,24 h,base,v2final,22.797
+Imbituba,concurrent,1095,24 h,base,rev1_A1,20.352
+Imbituba,concurrent,1095,24 h,base,rev1_A2,18.756
+Imbituba,concurrent,1095,24 h,base,rev1_A3,24.466
+Imbituba,concurrent,1095,24 h,full,rev1_F1,29.845
+Imbituba,concurrent,1095,24 h,full,rev1_F2,28.96
+Imbituba,concurrent,1095,24 h,full,rev1_F3,27.115
+Imbituba,concurrent,1095,24 h,cut,rev1_G1,27.008
+Imbituba,concurrent,1095,24 h,cut,rev1_G2,28.863
+Imbituba,concurrent,1095,24 h,cut,rev1_G3,27.814
+Imbituba,concurrent,1095,48 h,base,v2final,33.891
+Imbituba,concurrent,1095,48 h,base,rev1_A1,30.328
+Imbituba,concurrent,1095,48 h,base,rev1_A2,33.493
+Imbituba,concurrent,1095,48 h,base,rev1_A3,34.427
+Imbituba,concurrent,1095,48 h,full,rev1_F1,40.366
+Imbituba,concurrent,1095,48 h,full,rev1_F2,40.249
+Imbituba,concurrent,1095,48 h,full,rev1_F3,37.844
+Imbituba,concurrent,1095,48 h,cut,rev1_G1,36.687
+Imbituba,concurrent,1095,48 h,cut,rev1_G2,41.184
+Imbituba,concurrent,1095,48 h,cut,rev1_G3,38.337
+"2 never-trained gauges together (Ubatuba, Macae)",concurrent,1254,4 h,base,v2final,2.06
+"2 never-trained gauges together (Ubatuba, Macae)",concurrent,1254,4 h,base,rev1_A1,7.064
+"2 never-trained gauges together (Ubatuba, Macae)",concurrent,1254,4 h,base,rev1_A2,1.182
+"2 never-trained gauges together (Ubatuba, Macae)",concurrent,1254,4 h,base,rev1_A3,3.288
+"2 never-trained gauges together (Ubatuba, Macae)",concurrent,1254,4 h,full,rev1_F1,7.775
+"2 never-trained gauges together (Ubatuba, Macae)",concurrent,1254,4 h,full,rev1_F2,4.473
+"2 never-trained gauges together (Ubatuba, Macae)",concurrent,1254,4 h,full,rev1_F3,5.979
+"2 never-trained gauges together (Ubatuba, Macae)",concurrent,1254,4 h,cut,rev1_G1,5.9
+"2 never-trained gauges together (Ubatuba, Macae)",concurrent,1254,4 h,cut,rev1_G2,5.919
+"2 never-trained gauges together (Ubatuba, Macae)",concurrent,1254,4 h,cut,rev1_G3,4.939
+"2 never-trained gauges together (Ubatuba, Macae)",concurrent,1254,8 h,base,v2final,5.276
+"2 never-trained gauges together (Ubatuba, Macae)",concurrent,1254,8 h,base,rev1_A1,7.712
+"2 never-trained gauges together (Ubatuba, Macae)",concurrent,1254,8 h,base,rev1_A2,3.996
+"2 never-trained gauges together (Ubatuba, Macae)",concurrent,1254,8 h,base,rev1_A3,7.39
+"2 never-trained gauges together (Ubatuba, Macae)",concurrent,1254,8 h,full,rev1_F1,9.66
+"2 never-trained gauges together (Ubatuba, Macae)",concurrent,1254,8 h,full,rev1_F2,9.285
+"2 never-trained gauges together (Ubatuba, Macae)",concurrent,1254,8 h,full,rev1_F3,9.009
+"2 never-trained gauges together (Ubatuba, Macae)",concurrent,1254,8 h,cut,rev1_G1,7.351
+"2 never-trained gauges together (Ubatuba, Macae)",concurrent,1254,8 h,cut,rev1_G2,8.641
+"2 never-trained gauges together (Ubatuba, Macae)",concurrent,1254,8 h,cut,rev1_G3,9.115
+"2 never-trained gauges together (Ubatuba, Macae)",concurrent,1254,12 h,base,v2final,8.69
+"2 never-trained gauges together (Ubatuba, Macae)",concurrent,1254,12 h,base,rev1_A1,9.749
+"2 never-trained gauges together (Ubatuba, Macae)",concurrent,1254,12 h,base,rev1_A2,7.346
+"2 never-trained gauges together (Ubatuba, Macae)",concurrent,1254,12 h,base,rev1_A3,9.481
+"2 never-trained gauges together (Ubatuba, Macae)",concurrent,1254,12 h,full,rev1_F1,13.039
+"2 never-trained gauges together (Ubatuba, Macae)",concurrent,1254,12 h,full,rev1_F2,9.906
+"2 never-trained gauges together (Ubatuba, Macae)",concurrent,1254,12 h,full,rev1_F3,11.65
+"2 never-trained gauges together (Ubatuba, Macae)",concurrent,1254,12 h,cut,rev1_G1,10.216
+"2 never-trained gauges together (Ubatuba, Macae)",concurrent,1254,12 h,cut,rev1_G2,10.031
+"2 never-trained gauges together (Ubatuba, Macae)",concurrent,1254,12 h,cut,rev1_G3,9.638
+"2 never-trained gauges together (Ubatuba, Macae)",concurrent,1254,24 h,base,v2final,15.952
+"2 never-trained gauges together (Ubatuba, Macae)",concurrent,1254,24 h,base,rev1_A1,20.811
+"2 never-trained gauges together (Ubatuba, Macae)",concurrent,1254,24 h,base,rev1_A2,20.162
+"2 never-trained gauges together (Ubatuba, Macae)",concurrent,1254,24 h,base,rev1_A3,18.744
+"2 never-trained gauges together (Ubatuba, Macae)",concurrent,1254,24 h,full,rev1_F1,24.919
+"2 never-trained gauges together (Ubatuba, Macae)",concurrent,1254,24 h,full,rev1_F2,21.143
+"2 never-trained gauges together (Ubatuba, Macae)",concurrent,1254,24 h,full,rev1_F3,22.097
+"2 never-trained gauges together (Ubatuba, Macae)",concurrent,1254,24 h,cut,rev1_G1,21.039
+"2 never-trained gauges together (Ubatuba, Macae)",concurrent,1254,24 h,cut,rev1_G2,19.345
+"2 never-trained gauges together (Ubatuba, Macae)",concurrent,1254,24 h,cut,rev1_G3,19.092
+"2 never-trained gauges together (Ubatuba, Macae)",concurrent,1254,48 h,base,v2final,26.741
+"2 never-trained gauges together (Ubatuba, Macae)",concurrent,1254,48 h,base,rev1_A1,32.089
+"2 never-trained gauges together (Ubatuba, Macae)",concurrent,1254,48 h,base,rev1_A2,31.938
+"2 never-trained gauges together (Ubatuba, Macae)",concurrent,1254,48 h,base,rev1_A3,30.803
+"2 never-trained gauges together (Ubatuba, Macae)",concurrent,1254,48 h,full,rev1_F1,36.706
+"2 never-trained gauges together (Ubatuba, Macae)",concurrent,1254,48 h,full,rev1_F2,34.146
+"2 never-trained gauges together (Ubatuba, Macae)",concurrent,1254,48 h,full,rev1_F3,33.696
+"2 never-trained gauges together (Ubatuba, Macae)",concurrent,1254,48 h,cut,rev1_G1,33.409
+"2 never-trained gauges together (Ubatuba, Macae)",concurrent,1254,48 h,cut,rev1_G2,33.4
+"2 never-trained gauges together (Ubatuba, Macae)",concurrent,1254,48 h,cut,rev1_G3,33.122

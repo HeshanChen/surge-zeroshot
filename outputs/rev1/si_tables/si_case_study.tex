@@ -1,0 +1,87 @@
+\paragraph{Supplementary Note 2. Case study on the Brazilian coast.} The network of this study is sparse along the Brazilian coast and the western South Atlantic (Discussion). This case study lists the Brazilian sea level records, tests the full model at five Brazilian gauges that are not part of the dataset, and adds one of them to the training set. Four of the five gauges do not meet the admission rule of the dataset and four of the five records come from sources outside GESLA-3, so they stand outside the frozen dataset and test set on which every result of the paper is computed.
+
+\emph{Records.} The dataset admits records that span at least 15 calendar years, hold at least 90{,}000 values and have no more than half of their hours missing (Methods). GESLA-3 holds 35 Brazilian records (Supplementary Table~\ref{sitab:brazilrecords}a). Five span 15 calendar years: Canan\'eia, Ilha Fiscal and Salvador are in the training set, Ponta da Madeira is one of the 84 test gauges, and Rio Grande was rejected because 77\% of its hours are missing. The other 30 records are shorter. We also examined the IBGE RMPG network, the Brazilian Navy records held by UHSLC, SiMCosta and the IOC facility (Supplementary Table~\ref{sitab:brazilrecords}b). Among the open-coast records that the dataset does not already hold, one meets the admission rule: Imbituba (IBGE, 2001 to 2026, 20.9 years of valid data). Its clock ran late by a median of 16.5 minutes between 2002 and 2019. Arraial do Cabo (8.2 years), Ubatuba (3.9 years) and the SiMCosta record at Tramanda\'{\i} (5.4 years) are too short for the dataset, and Maca\'e (2001 to 2015) is a borderline case. These four serve as tests only.
+
+\emph{Test outside the network.} We scored the full model at these five gauges without retraining, with the protocol of the paper (Supplementary Table~\ref{sitab:brazilskill}). Skill over all leads is positive at every gauge: 28\% at Imbituba, 25\% at Tramanda\'{\i}, 21\% at Ubatuba, 16\% at Maca\'e and 15\% at Arraial do Cabo, against 37\% at the 84 test gauges. At 8~h it is 19\% at Imbituba and between $-$2 and 9\% at the other four gauges, against 30\% at the 84 test gauges. Skill at short leads on this coast is therefore low. Surge here travels northward along the shelf (the daily surge at Imbituba leads that at Canan\'eia, 365~km away, by about 8~h, with a correlation of 0.94), and a model that reads the weather at one point does not see it coming. The two training gauges on this coast show the same pattern (16\% and 10\% at 8~h).
+
+\emph{Adding a gauge.} Imbituba was added to the 760 training gauges and the model was retrained three times with the unchanged recipe. Four runs without Imbituba (the full model and three repeats) serve as the comparison. Imbituba supplies 0.17\% of the training windows. Four gauges on the same coast were never used in training: Tramanda\'{\i} (244~km from Imbituba), Ubatuba (634~km), Arraial do Cabo (886~km) and Maca\'e (949~km). With the whole Imbituba record in training, skill at the last three rose by 3 to 5 points at leads of 8, 24 and 48~h, and every run with Imbituba exceeded every run without it (Supplementary Fig.~\ref{sifig:brazil}, vermilion). At Tramanda\'{\i}, skill over all leads rose from 23 to 29\% without Imbituba to 28 to 32\% with it. Skill at the 84 test gauges did not change.
+
+Surge travels along this coast, so the model could gain simply by having seen the same events at Imbituba. We therefore repeated the experiment with the Imbituba record cut at the end of 2016 (Supplementary Fig.~\ref{sifig:brazil}, blue). The record at Arraial do Cabo begins in August 2017, so none of its forecasts overlaps the Imbituba training data. Its skill still rose by about 3 points at 24~h and 48~h, and all three runs exceeded all four runs without Imbituba. At 8~h the rise was 2.4 points, which lies within the spread between runs. At Maca\'e, whose record ends in 2015, the gain remained at 8~h and 12~h and did not repeat at 24~h and beyond.
+
+One added gauge therefore improved forecasts at leads of 12~h and longer at a gauge never used in training, about 900~km away, and this gain does not depend on training data from the same period. The effect at shorter leads and for the largest events is not established with three runs per arm. Skill at 8~h on this coast remains low after the addition (3 to 13\% at the three south-eastern gauges, against 30\% across the 84 test gauges). This supports the argument of the paper for this coast in particular: the present network serves it least, and one gauge added to the network changes forecasts hundreds of kilometres away.
+
+\begin{table}[htbp]\centering
+\caption{Brazilian sea level records and their status under the admission rule of the dataset (a span of at least 15 calendar years, at least 90{,}000 hourly values, no more than half of the hours missing). a, The 35 records of GESLA-3, with the station names and codes of the archive; years, calendar years and hourly values are those of the archived record. b, Records of the other sources examined for Supplementary Note~2: the permanent tide gauge network of the Brazilian Institute of Geography and Statistics (IBGE RMPG), the Brazilian Coastal Monitoring System (SiMCosta) and the Sea Level Station Monitoring Facility of the Intergovernmental Oceanographic Commission (IOC); hourly values are those of the record as provided. Test only marks the gauges of Supplementary Table~\ref{sitab:brazilskill}. $^{\ast}$Also a test gauge of Supplementary Table~\ref{sitab:brazilskill}.}\label{sitab:brazilrecords}
+\scriptsize\setlength{\tabcolsep}{4pt}\vspace{0.5em}
+\providecommand{\arraybackslash}{\let\\\tabularnewline}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}p{0.27\textwidth}ccrp{0.37\textwidth}@{}}\toprule
+Record & Years & Calendar years & Hourly values & Status\\\midrule
+\multicolumn{5}{l}{\textit{a, GESLA-3 (35 records)}}\\
+\raggedright\arraybackslash Bel\'em (USCGS), 229a & 1955--1968 & 14 & 122{,}733 & \raggedright\arraybackslash Fewer than 15 calendar years\\
+\raggedright\arraybackslash Canan\'eia, 281a & 1954--2006 & 53 & 463{,}245 & \raggedright\arraybackslash Training set\\
+\raggedright\arraybackslash Canan\'eia, 281b & 2014--2016 & 3 & 24{,}092 & \raggedright\arraybackslash Fewer than 15 calendar years\\
+\raggedright\arraybackslash Canavieiras (USCGS), 707a & 1956--1961 & 6 & 51{,}861 & \raggedright\arraybackslash Fewer than 15 calendar years\\
+\raggedright\arraybackslash Fernando de Noronha, 203a & 1982--1983 & 2 & 5{,}586 & \raggedright\arraybackslash Fewer than 15 calendar years\\
+\raggedright\arraybackslash Fernando de Noronha, 203b & 1984--1985 & 2 & 13{,}798 & \raggedright\arraybackslash Fewer than 15 calendar years\\
+\raggedright\arraybackslash Fernando de Noronha, 203c & 1985--1986 & 2 & 9{,}923 & \raggedright\arraybackslash Fewer than 15 calendar years\\
+\raggedright\arraybackslash Fortaleza, 283b & 1995--1998 & 4 & 20{,}544 & \raggedright\arraybackslash Fewer than 15 calendar years\\
+\raggedright\arraybackslash Fortaleza, 283c & 2008--2018 & 11 & 93{,}919 & \raggedright\arraybackslash Fewer than 15 calendar years\\
+\raggedright\arraybackslash Fortaleza (USCGS), 283a & 1955--1968 & 14 & 122{,}733 & \raggedright\arraybackslash Fewer than 15 calendar years\\
+\raggedright\arraybackslash Ilha Fiscal, Rio de Janeiro, 280a & 1963--2013 & 51 & 446{,}301 & \raggedright\arraybackslash Training set\\
+\raggedright\arraybackslash Imbituba, 718a & 2001--2010 & 10 & 82{,}041 & \raggedright\arraybackslash Fewer than 15 calendar years\\
+\raggedright\arraybackslash Lu\'{\i}s Correia, 711a & 1984--1985 & 2 & 9{,}073 & \raggedright\arraybackslash Fewer than 15 calendar years\\
+\raggedright\arraybackslash Maca\'e, 719a & 2001--2008 & 8 & 65{,}475 & \raggedright\arraybackslash Fewer than 15 calendar years\\
+\raggedright\arraybackslash Ponta da Madeira, 715a & 1988--2003 & 16 & 140{,}253 & \raggedright\arraybackslash Test set\\
+\raggedright\arraybackslash Natal, 202a & 1982--1983 & 2 & 3{,}639 & \raggedright\arraybackslash Fewer than 15 calendar years\\
+\raggedright\arraybackslash Natal, 202b & 1983--1984 & 2 & 5{,}290 & \raggedright\arraybackslash Fewer than 15 calendar years\\
+\raggedright\arraybackslash Natal, 202c & 1984--1985 & 2 & 15{,}452 & \raggedright\arraybackslash Fewer than 15 calendar years\\
+\raggedright\arraybackslash St Peter and St Paul Rocks, 201a & 1982--1985 & 4 & 26{,}702 & \raggedright\arraybackslash Fewer than 15 calendar years\\
+\raggedright\arraybackslash Recife (USCGS), 712a & 1955--1968 & 14 & 116{,}833 & \raggedright\arraybackslash Fewer than 15 calendar years\\
+\raggedright\arraybackslash Rio de Janeiro (CG), 709a & 1955--1968 & 14 & 122{,}724 & \raggedright\arraybackslash Fewer than 15 calendar years\\
+\raggedright\arraybackslash Rio Grande, 714a & 1981--2003 & 23 & 197{,}349 & \raggedright\arraybackslash Rejected, 77\% of hours missing\\
+\raggedright\arraybackslash Salvador, 708b & 2004--2018 & 15 & 124{,}881 & \raggedright\arraybackslash Training set\\
+\raggedright\arraybackslash Salvador (USCGS), 708a & 1955--1964 & 10 & 87{,}669 & \raggedright\arraybackslash Fewer than 15 calendar years\\
+\raggedright\arraybackslash Santana, 716a & 1970--1972 & 3 & 18{,}912 & \raggedright\arraybackslash Fewer than 15 calendar years\\
+\raggedright\arraybackslash Santana, 716b & 1975--1976 & 2 & 17{,}541 & \raggedright\arraybackslash Fewer than 15 calendar years\\
+\raggedright\arraybackslash Santana, 716c & 1984--1985 & 2 & 13{,}128 & \raggedright\arraybackslash Fewer than 15 calendar years\\
+\raggedright\arraybackslash Santana, 716d & 1996--1997 & 2 & 8{,}616 & \raggedright\arraybackslash Fewer than 15 calendar years\\
+\raggedright\arraybackslash Santana, 716e & 2006--2007 & 2 & 17{,}517 & \raggedright\arraybackslash Fewer than 15 calendar years\\
+\raggedright\arraybackslash Santana (SSN), 717a & 1994--1995 & 2 & 6{,}744 & \raggedright\arraybackslash Fewer than 15 calendar years\\
+\raggedright\arraybackslash Santana (SSN), 717b & 1999--2000 & 2 & 9{,}504 & \raggedright\arraybackslash Fewer than 15 calendar years\\
+\raggedright\arraybackslash Suape, 710a & 1982--1984 & 3 & 18{,}264 & \raggedright\arraybackslash Fewer than 15 calendar years\\
+\raggedright\arraybackslash Termisa, 284a & 1993--1995 & 3 & 16{,}056 & \raggedright\arraybackslash Fewer than 15 calendar years\\
+\raggedright\arraybackslash Trindade, 204a & 1983--1983 & 1 & 1{,}363 & \raggedright\arraybackslash Fewer than 15 calendar years\\
+\raggedright\arraybackslash Ubatuba, 282a$^{\ast}$ & 2013--2017 & 5 & 35{,}978 & \raggedright\arraybackslash Fewer than 15 calendar years\\
+\addlinespace
+\multicolumn{5}{l}{\textit{b, Other sources}}\\
+\raggedright\arraybackslash Imbituba, IBGE RMPG & 2001--2026 & 26 & 192{,}573 & \raggedright\arraybackslash Meets the rule (20.9 years of valid data after cleaning); added to training in the experiment of this note\\
+\raggedright\arraybackslash Salvador, IBGE RMPG & 2004--2025 & 22 & 179{,}791 & \raggedright\arraybackslash Same gauge as record 708b in the training set\\
+\raggedright\arraybackslash Santana, IBGE RMPG & 2005--2025 & 21 & 148{,}959 & \raggedright\arraybackslash River port on the Amazon, outside the open coast; not used\\
+\raggedright\arraybackslash Fortaleza, IBGE RMPG & 2008--2025 & 18 & 154{,}948 & \raggedright\arraybackslash Not used: spurious extremes in the consolidated series; the research quality record held by UHSLC disagrees with the raw files after September 2021 and spans 13 calendar years without that part\\
+\raggedright\arraybackslash Maca\'e, IBGE RMPG & 2001--2015 & 15 & 94{,}716 & \raggedright\arraybackslash Borderline (88{,}193 values after cleaning); test only\\
+\raggedright\arraybackslash Arraial do Cabo, IBGE RMPG & 2017--2025 & 9 & 74{,}723 & \raggedright\arraybackslash Fewer than 15 calendar years; test only\\
+\raggedright\arraybackslash Bel\'em, IBGE RMPG & 2019--2024 & 6 & 34{,}982 & \raggedright\arraybackslash Fewer than 15 calendar years\\
+\raggedright\arraybackslash Tramanda\'{\i}, SiMCosta & 2017--2026 & 10 & 48{,}537 & \raggedright\arraybackslash Fewer than 15 calendar years; test only\\
+\raggedright\arraybackslash Tramanda\'{\i}, Imbituba, Rio Grande and S\~ao Jos\'e do Norte, SiMCosta gauges relayed by the IOC facility & 2025--2026 & 2 & under 9{,}000 each & \raggedright\arraybackslash Less than one year of valid data each; used for comparison only\\
+\bottomrule\end{tabular*}
+\end{table}
+
+\begin{table}[htbp]\centering
+\caption{Skill of the full model at the five Brazilian gauges of the case study (Supplementary Note~2), without retraining. Entries are skill relative to persistence in percent at three lead times and over all leads, with the protocol of the main evaluation. Forecast windows are the fully continuous windows issued every 48 h, and at Tramanda\'{\i} every hourly window of the record. The last row repeats the main evaluation (Supplementary Table~\ref{sitab:checks}).}\label{sitab:brazilskill}
+\footnotesize\setlength{\tabcolsep}{4pt}\vspace{0.5em}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lllrcccc@{}}\toprule
+Gauge & Source & Years & Forecast windows & 8 h & 24 h & 48 h & all leads\\\midrule
+Imbituba & IBGE RMPG & 2001--2026 & 1{,}447 & 18.8 & 22.5 & 32.6 & 27.9\\
+Tramanda\'{\i} & SiMCosta & 2017--2026 & 23{,}234 & 6.7 & 23.0 & 31.1 & 25.0\\
+Ubatuba & GESLA-3 & 2013--2017 & 583 & 8.7 & 19.7 & 28.9 & 21.2\\
+Maca\'e & IBGE RMPG & 2001--2015 & 1{,}188 & $-2.4$ & 9.4 & 24.9 & 16.1\\
+Arraial do Cabo & IBGE RMPG & 2017--2025 & 915 & 3.3 & 10.2 & 23.7 & 15.3\\
+\addlinespace
+The 84 test gauges of the paper & GESLA-3 & & 170{,}955 & 30.3 & 34.4 & 39.5 & 37.3\\
+\bottomrule\end{tabular*}
+\end{table}
+
+\begin{figure}[h]\centering
+\includegraphics[width=\textwidth]{brazil_added_gauge.pdf}
+\caption{Skill at Brazilian gauges when Imbituba is added to training. Each thin line is one training run, drawn as its skill minus the mean of the four runs without Imbituba (grey). Thick lines are group means and bands show the range over runs. Vermilion: Imbituba added with its whole record (2001 to 2026). Blue: Imbituba added with its record cut at the end of 2016. a to d, Gauges never used in training, forecasts issued after the end of the cut record; c combines the gauges of a and b, and at Tramanda\'{\i} (d) every hourly window of the record is scored. e to g, Gauges never used in training, forecasts issued while the cut record was recording; g combines the gauges of e and f. h, Imbituba, forecasts issued after the end of the cut record.}\label{sifig:brazil}
+\end{figure}

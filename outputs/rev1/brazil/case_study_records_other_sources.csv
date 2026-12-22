@@ -1,0 +1,10 @@
+record,years,calendar_years,hourly_values,status
+"Imbituba, IBGE RMPG",2001 to 2026,26,"192,573",Meets the rule (20.9 years of valid data after cleaning); added to training in the experiment of this note
+"Salvador, IBGE RMPG",2004 to 2025,22,"179,791",Same gauge as record 708b in the training set
+"Santana, IBGE RMPG",2005 to 2025,21,"148,959","River port on the Amazon, outside the open coast; not used"
+"Fortaleza, IBGE RMPG",2008 to 2025,18,"154,948",Not used: spurious extremes in the consolidated series; the research quality record held by UHSLC disagrees with the raw files after September 2021 and spans 13 calendar years without that part
+"Macae, IBGE RMPG",2001 to 2015,15,"94,716","Borderline (88,193 values after cleaning); test only"
+"Arraial do Cabo, IBGE RMPG",2017 to 2025,9,"74,723",Fewer than 15 calendar years; test only
+"Belem, IBGE RMPG",2019 to 2024,6,"34,982",Fewer than 15 calendar years
+"Tramandai, SiMCosta",2017 to 2026,10,"48,537",Fewer than 15 calendar years; test only
+"Tramandai, Imbituba, Rio Grande and Sao Jose do Norte, SiMCosta gauges relayed by the IOC facility",2025 to 2026,2,"under 9,000 each",Less than one year of valid data each; used for comparison only

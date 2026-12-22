@@ -1,4 +1,4 @@
-# Training runs of the first revision (v1.1.0)
+# Training runs of the revisions (v1.1.0 and v1.2.0)
 
 All runs use the training recipe of the submitted model (`scripts/train.py`), with the seed fixed. The codes below appear in
 the names of the result tables: `outputs/eval_full_lstmq_rev1_<code>_cont.{csv,log}` is the evaluation on continuous windows
@@ -15,8 +15,12 @@ at the 84 test gauges, and `outputs/train_lstmq_rev1_<code>.log` the training lo
 | M1 | seismic mask restricted to earthquakes with a recorded tsunami run-up near the gauge | `catalog/exp_split_final.csv` | 1 | `models/deploy_760_confirmed_seismic_mask_seed1_best.pt` |
 | RN1 to RN3 | 298 gauges, none on a continental shelf wider than 100 km | `catalog/exp_split_rev1_r298narrow_s{1,2,3}.csv` | 1 to 3 | `models/shelf_298_narrow_only_draw{1,2,3}_seed{1,2,3}_best.pt` |
 | RK1 to RK3 | the same number of gauges from each of the same countries, any shelf width | `catalog/exp_split_rev1_r298matched_s{1,2,3}.csv` | 1 to 3 | `models/shelf_298_matched_any_shelf_draw{1,2,3}_seed{1,2,3}_best.pt` |
+| F1 to F3 | v1.2.0: the recipe of the submitted model with one gauge added to the training set, Imbituba (Brazil), whole record | `catalog/exp_split_final.csv` and `catalog/extra_train_imbituba.csv` | 1 to 3 | `models/deploy_760_plus_imbituba_seed{1,2,3}_best.pt` |
+| G1 to G3 | v1.2.0: as F1 to F3, with the Imbituba record cut at the end of 2016 | `catalog/exp_split_final.csv` and `catalog/extra_train_imbituba_to2016.csv` | 1 to 3 | `models/deploy_760_plus_imbituba_to2016_seed{1,2,3}_best.pt` |
 
-Draw k of a composition or shelf experiment was trained with seed k.
+Draw k of a composition or shelf experiment was trained with seed k. The runs F and G belong to the case study on the Brazilian
+coast: they were scored with `scripts/experiments/rev1/brazil_eval.py`, their results are in `outputs/rev1/brazil/`, and they
+have no table `eval_full_lstmq_rev1_<code>_cont`.
 
 Suffixes of the evaluation tables:
 

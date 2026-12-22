@@ -1,0 +1,7 @@
+gauge,source,years,forecast_windows,skill_8h,skill_24h,skill_48h,skill_all_leads
+Imbituba,IBGE RMPG,2001 to 2026,1447,18.8,22.5,32.6,27.9
+Tramandai,SiMCosta,2017 to 2026,23234,6.7,23.0,31.1,25.0
+Ubatuba,GESLA-3,2013 to 2017,583,8.7,19.7,28.9,21.2
+Macae,IBGE RMPG,2001 to 2015,1188,-2.4,9.4,24.9,16.1
+Arraial do Cabo,IBGE RMPG,2017 to 2025,915,3.3,10.2,23.7,15.3
+The 84 test gauges of the paper,GESLA-3,,170955,30.3,34.4,39.5,37.3
